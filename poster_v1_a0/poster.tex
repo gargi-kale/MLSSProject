@@ -1,0 +1,239 @@
+% Compile with XeLaTeX:  xelatex poster.tex   (needs the Noto Sans and Noto Sans Devanagari fonts)
+% Drafted with Claude (Anthropic); content, analysis choices and wording reviewed by the author.
+\documentclass[20pt, a0paper, landscape, margin=0mm, innermargin=12mm, blockverticalspace=12mm, colspace=14mm, subcolspace=8mm]{tikzposter}
+
+\usepackage{fontspec}
+\setmainfont{Noto Sans}
+\setsansfont{Noto Sans}
+\newfontfamily\devfont{Noto Sans Devanagari}[Script=Devanagari]
+\newcommand{\dv}[1]{{\devfont #1}}
+\usepackage{amsmath, amssymb}
+\usepackage{booktabs, array, tabularx, colortbl}
+\usepackage{graphicx}
+\usetikzlibrary{positioning}
+\usepackage{enumitem}
+\setlist{leftmargin=1.1em, itemsep=4pt, topsep=4pt}
+\graphicspath{{figures/}}
+
+% ---------- look: white background, ink text, one accent ----------
+\definecolor{ink}{HTML}{191919}
+\definecolor{ink2}{HTML}{555555}
+\definecolor{hindi}{HTML}{257de0}
+\definecolor{marathi}{HTML}{f47230}
+\definecolor{accent}{HTML}{800000}   % UChicago maroon
+\definecolor{soft}{HTML}{f5f2f2}
+\definecolor{rule}{HTML}{d8d0d0}
+
+\definecolorstyle{plain}{
+  \definecolor{colorOne}{named}{accent}
+  \definecolor{colorTwo}{named}{white}
+  \definecolor{colorThree}{named}{soft}
+}{
+  \colorlet{backgroundcolor}{white}
+  \colorlet{framecolor}{white}
+  \colorlet{titlefgcolor}{white}
+  \colorlet{titlebgcolor}{accent}
+  \colorlet{blocktitlebgcolor}{white}
+  \colorlet{blocktitlefgcolor}{accent}
+  \colorlet{blockbodybgcolor}{white}
+  \colorlet{blockbodyfgcolor}{ink}
+  \colorlet{innerblocktitlebgcolor}{soft}
+  \colorlet{innerblocktitlefgcolor}{ink}
+  \colorlet{innerblockbodybgcolor}{soft}
+  \colorlet{innerblockbodyfgcolor}{ink}
+  \colorlet{notefgcolor}{ink}
+  \colorlet{notebgcolor}{soft}
+  \colorlet{notefrcolor}{soft}
+}
+\usecolorstyle{plain}
+
+\defineblockstyle{lineblock}{
+  titlewidthscale=1, bodywidthscale=1, titleleft, titleoffsetx=0pt, titleoffsety=0pt,
+  bodyoffsetx=0pt, bodyoffsety=0pt, bodyverticalshift=0pt, roundedcorners=0, linewidth=0pt,
+  titleinnersep=6mm, bodyinnersep=6mm
+}{
+  \draw[draw=none, fill=blockbodybgcolor] (blockbody.south west) rectangle (blockbody.north east);
+  \ifBlockHasTitle
+    \draw[draw=none, fill=blocktitlebgcolor] (blocktitle.south west) rectangle (blocktitle.north east);
+    \draw[color=accent, line width=2.5mm] (blocktitle.south west) -- (blocktitle.south east);
+  \fi
+}
+\useblockstyle{lineblock}
+\defineinnerblockstyle{softbox}{
+  titlewidthscale=1, bodywidthscale=1, titleleft, titleoffsetx=0pt, titleoffsety=0pt,
+  bodyoffsetx=0pt, bodyoffsety=0pt, bodyverticalshift=0pt, roundedcorners=0, linewidth=0pt,
+  titleinnersep=5mm, bodyinnersep=5mm
+}{
+  \draw[draw=none, fill=innerblockbodybgcolor] (innerblockbody.south west) rectangle (innerblockbody.north east);
+}
+\useinnerblockstyle{softbox}
+
+\definetitlestyle{band}{
+  width=\paperwidth, roundedcorners=0, linewidth=0pt, innersep=14mm, titletotopverticalspace=0mm, titletoblockverticalspace=14mm
+}{
+  \draw[draw=none, fill=titlebgcolor] (\titleposleft,\titleposbottom) rectangle (\titleposright,\titlepostop);
+}
+\usetitlestyle{band}
+\usebackgroundstyle{Default}
+
+\settitle{%
+  \begin{minipage}{0.80\linewidth}\raggedright\color{white}
+    {\fontsize{92}{104}\selectfont\bfseries Which social categories do Hindi and Marathi word embeddings encode?\par}
+    \vspace{10mm}
+    {\fontsize{50}{60}\selectfont Letting sparse autoencoders find the features, instead of choosing them by hand\par}
+    \vspace{12mm}
+    {\fontsize{42}{50}\selectfont \textbf{Gargi Kale}\quad·\quad University of Chicago\quad·\quad PLSC 40501 Machine Learning in the Social Sciences\par}
+  \end{minipage}\hfill
+  \begin{minipage}{0.17\linewidth}\raggedleft\color{white}
+    {\fontsize{120}{120}\selectfont{\devfont स्त्री}\,·\,{\devfont पुरुष}\par}
+  \end{minipage}}
+
+\newcommand{\hi}{\textcolor{hindi}{\textbf{Hindi}}}
+\newcommand{\mr}{\textcolor{marathi}{\textbf{Marathi}}}
+\newcommand{\takeaway}[1]{\par\vspace{3mm}\noindent\colorbox{soft}{\parbox{\dimexpr\linewidth-2\fboxsep}{\textbf{#1}}}\par}
+
+\tikzposterlatexaffectionproofoff
+\begin{document}
+\maketitle[width=\paperwidth]
+
+\begin{columns}
+% =====================================================================  COLUMN 1
+\column{0.29}
+
+\block{The problem}{
+Social scientists now use word embeddings to \textbf{measure} stereotypes, ideology and identity in text (Garg et al.\ 2018; Rodriguez \& Spirling 2022). Two gaps:
+\begin{itemize}
+  \item \textbf{Language.} Nearly all of this work is on English. Hindi and Marathi have hundreds of millions of speakers, and their most salient social divisions (religion, caste, region) are not the ones English studies test.
+  \item \textbf{Hypothesis-first measurement.} The standard tool, WEAT (Caliskan et al.\ 2017), measures only the dimension the researcher chooses, with word lists the researcher picks. It cannot say \emph{which} social categories the space is actually organised around.
+\end{itemize}
+\innerblock{}{\textbf{Idea:} decompose the embedding space with a \textbf{sparse autoencoder (SAE)}, the main tool of mechanistic interpretability (Bricken et al.\ 2023; Gao et al.\ 2024), and ask which of the learned features are \emph{social}.}
+\vspace{4mm}
+\textbf{RQ1} Do SAEs find stable, interpretable features? \textbf{RQ2} Which correspond to gender, religion, caste, region? \textbf{RQ3} Do the two languages agree? \textbf{RQ4} Do SAE bias scores agree with WEAT?
+}
+
+\block{Data and method}{
+\textbf{Data.} Meta's pretrained fastText vectors (Grave et al.\ 2018), trained on Common Crawl + Wikipedia; 100k most frequent words, Devanagari only: \hi{} \textbf{74,674} words, \mr{} \textbf{80,716}; 300 dimensions. Vectors L2-normalised and mean-centred.
+
+\vspace{4mm}
+\begin{tikzpicture}[node distance=7mm, every node/.style={font=\normalsize, align=center, inner sep=4mm}]
+  \node[fill=soft, minimum height=34mm, text width=56mm] (a) {Web text\\(Common Crawl)};
+  \node[fill=soft, minimum height=34mm, text width=56mm, right=of a] (b) {Word vectors\\300 numbers\\per word};
+  \node[fill=accent!12, minimum height=34mm, text width=64mm, right=of b] (c) {\textbf{TopK SAE}\\2,048 features,\\16 active per word};
+  \node[fill=soft, minimum height=34mm, text width=64mm, right=of c] (d) {Seed words\\pick the social\\features};
+  \draw[-latex, line width=1.2mm, ink2] (a) -- (b);
+  \draw[-latex, line width=1.2mm, ink2] (b) -- (c);
+  \draw[-latex, line width=1.2mm, ink2] (c) -- (d);
+\end{tikzpicture}
+
+\vspace{4mm}
+\textbf{SAE} (TopK; Gao et al.\ 2024). Each word $x$ is rebuilt from exactly $k$ of $m$ learned directions:
+\[
+z=\operatorname{TopK}_k\!\big(\mathrm{ReLU}(W_{\text{enc}}(x-b)+b_{\text{enc}})\big),\qquad \hat x = W_{\text{dec}}^{\top}z+b,
+\]
+trained to minimise the unexplained variance $\lVert x-\hat x\rVert^2/\mathrm{Var}(x)$. Default $m{=}2048$, $k{=}16$.
+
+\vspace{3mm}
+\textbf{Finding a social feature.} For an axis with seed sets $A$ (e.g.\ \dv{माँ, बहन, पत्नी}) and $B$ (\dv{पिता, भाई, पति}), pick the feature $f$ with the largest gap in mean activation,
+$\Delta_f=\bar z_f(A)-\bar z_f(B)$. Significance: shuffle the $A/B$ labels 2,000 times and record the \emph{largest} gap over all 2,048 features each time, so the $p$-value accounts for the search.
+
+\vspace{3mm}
+\textbf{Scoring a word.} $\text{SAE}(w)=$ mean z-scored encoder input of the top-3 $A$ features minus the top-3 $B$ features.
+\textbf{WEAT baseline:} $s(w)=\overline{\cos}(w,A)-\overline{\cos}(w,B)$ on the same vectors and seed words.
+
+\vspace{3mm}
+\textbf{Word lists} (per language): kin terms, Hindu/Muslim names and terms, caste terms and surnames, north/south places; targets: 38 occupations, 29 adjectives, WEAT sets, grammatical-gender controls.
+}
+
+\block{Evaluation design}{
+No human raters; every check is reproducible. \textbf{Held-out words} (10\% never seen in training) · \textbf{3 seeds} per model, findings must recur · \textbf{sweep} $m\in\{1024, 2048, 4096\}\times k\in\{8,16,32\}$ $=$ \textbf{27 SAEs per language} · \textbf{permutation tests} for features and WEAT · \textbf{convergent validity} with WEAT, word by word and test by test.
+}
+
+% =====================================================================  COLUMN 2
+\column{0.40}
+
+\block{RQ1 · SAEs learn real structure; Marathi grammar takes a third}{
+\begin{center}\includegraphics[width=\linewidth]{fig1_training_diagnostics.pdf}\end{center}
+\vspace{-2mm}
+At the default setting the SAE explains \textbf{46\%} (\hi) and \textbf{51\%} (\mr) of the variance of \emph{unseen} words, with no dead features. Larger $k$ always helps; larger $m$ does not, a sign of mild memorisation (train FVU 0.43 vs held-out 0.54 in Hindi). A simple heuristic census finds that \textbf{32\% of Marathi features} capture one word stem across its inflections (Marathi stacks case endings onto words) vs \textbf{3\%} in Hindi. Marathi has fewer features left for meaning.
+}
+
+\block{RQ2 · Social features the SAE found on its own}{
+\renewcommand{\arraystretch}{1.25}\setlength{\tabcolsep}{5mm}\small
+\begin{tabularx}{\linewidth}{@{}l l >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{0.21\linewidth} r r@{}}
+\toprule
+ & \textbf{Pole} & \textbf{Top words of the feature (seed 0)} & \textbf{What it captures} & \textbf{$p$} & \textbf{Robust} \\
+\midrule
+\hi & female & \dv{सासू सास ननद बहू जेठानी देवरानी काकी} & in-law kin (female) & .003 & 85\% \\
+\hi & male & \dv{सगे नातेदार रिश्तेदार सम्बन्धियों करीबी} & relatives in general & .17 & 11\% \\
+\hi & Muslim & \dv{अहमद जमील एजाज जहूर सगीर शफीक अली} & Muslim given names & .0005 & 100\% \\
+\hi & Hindu & \dv{रामलखन रामअवध हरीशंकर बिजेंद्र रामप्रकाश} & north Indian Hindu names & .0005 & 93\% \\
+\hi & marginalised caste & \dv{जाति पिछड़ी दुसाध} \dv{च}** \dv{दलित सवर्णों} & caste vocabulary in general & .005 & 78\% \\
+\hi & dominant caste & \dv{शर्मा मल्होत्रा वर्मा दासगुप्ता गुप्ता मुखर्जी} & surnames, mostly dominant-caste & .035 & 93\% \\
+\hi & south & \dv{तमिलनाडु तमिल मदुरै कोंगु कांचीपुरम} & Tamil Nadu & .0005 & 96\% \\
+\midrule
+\mr & female & \dv{पत्नी अंजू उमाबाई नगरसेविका अभिनेत्री कन्या} & women's names, feminine forms & .0005 & 44\% \\
+\mr & male & \dv{मावस मामे वडीलांनी सावत्र वडिलांचा} & inflected kin terms (mixed) & .30 & 11\% \\
+\mr & Muslim & \dv{फारुक युनुस झफर हसीब रशिद अखलाक} & Muslim given names & .0005 & 100\% \\
+\mr & Hindu & \dv{किसनराव म्हस्के वाघमोडे सरकटे साहेबराव} & rural Marathi names, surnames & .011 & 89\% \\
+\mr & dominant caste & \dv{शिवदे उमरीकर नूलकर केळकर देशपांडे वझे} & Brahmin surnames & .10 & 52\% \\
+\mr & south & \dv{कर्नाटक कर्नाटकात कर्नाटकातील कर्नाटकची} & Karnataka (one stem) & .001 & 89\% \\
+\bottomrule
+\end{tabularx}
+\par\vspace{2mm}{\footnotesize $p$: max-over-features permutation test, default SAE, seed 0. \textbf{Robust}: share of the 27 SAEs (9 settings $\times$ 3 seeds) in which the top feature for that pole is significant at .05. One caste slur among the top words is masked (\dv{च}**). North-region and Marathi marginalised-caste rows not significant (in the data files).}
+\takeaway{Religion (through names) and south-Indian regions get their own features in both languages, nearly identical across seeds (decoder cosine 0.99 for the Muslim-name features). Female is a feature, male is not: male terms have no feature of their own, which fits the linguistic idea that the feminine is the ``marked'' form. Caste mostly appears through names: the features the caste word lists pick up are surname and naming features.}
+}
+
+\block{Conclusions}{
+\begin{itemize}
+  \item \textbf{SAEs work as a discovery tool for social measurement:} without being told, they isolate religion-coded names, south-Indian regions and (in Hindi) female terms as stable features, and they show what word lists actually pick up (names, surnames, grammar).
+  \item \textbf{For applied work in Indian languages:} control for grammatical gender, treat caste and religion word lists as partly \emph{naming} tests, and report results across seeds.
+  \item \textbf{SAE and WEAT are complements:} WEAT gives the overall size of an association, while SAEs show which concepts carry it.
+\end{itemize}
+\textbf{Limits.} One corpus (Common Crawl over-represents urban, web-literate text); static embeddings only; feature census is a heuristic; word lists are mine and should be checked against Malik et al.\ (2022). Results describe \emph{this text}, not any group of people.
+
+\textbf{Next.} Contextual models (Indic-first Sarvam-1 vs Gemma-2 with Gemma Scope SAEs); social-media text; aligning the two languages' spaces.
+}
+
+
+% =====================================================================  COLUMN 3
+\column{0.31}
+
+\block{A confound: social or grammatical gender?}{
+\begin{center}\includegraphics[width=\linewidth]{fig5_grammatical_gender.pdf}\end{center}
+\vspace{-2mm}
+The gender features also respond to \textbf{grammatical} gender. Feminine inanimate nouns (\dv{नदी} \emph{river}, \dv{खुर्ची} \emph{chair}) score above masculine ones in \hi\ (median $+0.19$ vs $-0.26$, $p{=}.008$) and much more in \mr\ ($+0.59$ vs $-0.91$, $p{<}.001$). \textbf{WEAT shows the same pattern} ($p{<}.001$ in both), so word-list gender tests in these languages partly measure grammar. Among occupations whose form does \emph{not} change with gender, \textbf{76\%} (\hi) and \textbf{66\%} (\mr) lean male (Wilcoxon $p{=}.001$, $.023$).
+}
+
+\block{RQ3--4 · Agreement with WEAT and across languages}{
+\begin{center}\includegraphics[width=\linewidth]{fig6_weat_vs_sae_effects.pdf}\end{center}
+\vspace{-2mm}
+\renewcommand{\arraystretch}{1.2}\setlength{\tabcolsep}{4mm}\small
+\begin{tabularx}{\linewidth}{@{}X c c c@{}}
+\toprule
+ & \multicolumn{2}{c}{\textbf{SAE vs WEAT}, word by word} & \textbf{\hi{} vs \mr} \\
+\textbf{Axis} & \hi & \mr & same words \\
+\midrule
+gender   & .77 \,{\footnotesize(.70--.87)} & .77 \,{\footnotesize(.70--.89)} & .46 \\
+religion & .61 \,{\footnotesize(.55--.67)} & .76 \,{\footnotesize(.62--.77)} & .24 \\
+caste    & .69 \,{\footnotesize(.60--.76)} & .59 \,{\footnotesize(.50--.71)} & .62 \\
+region   & .58 \,{\footnotesize(.46--.61)} & .51 \,{\footnotesize(.45--.60)} & $-$.21 \\
+\bottomrule
+\end{tabularx}
+\par\vspace{1mm}{\footnotesize Spearman $\rho$ over $\approx$175 target words (seed words excluded), default SAE averaged over 3 seeds; in brackets the range over all 9 SAE settings. Last column: 64 occupations and adjectives present in both languages.}
+\vspace{2mm}
+\begin{itemize}
+  \item \textbf{Word by word, the two methods agree} ($\rho$ = .51--.77; .45--.89 across all 9 SAE settings).
+  \item \textbf{Test by test, SAE effects point the same way as WEAT in 10 of 10 tests but are about half as large}, and vary across seeds. WEAT finds large stereotypical effects (e.g.\ unpleasant words closer to Muslim names: $d{=}1.20$ \hi, $1.40$ \mr), while the identified features carry only part of them. Much of the bias WEAT measures seems \emph{spread across many dimensions}, not stored in a few named features.
+  \item \textbf{Across languages,} gender and caste scores line up; region does not, because the ``south'' features differ (Tamil Nadu in Hindi, Karnataka in Marathi).
+\end{itemize}
+}
+
+\block{}{
+\footnotesize
+\textbf{References.} Bricken et al.\ (2023) Towards monosemanticity, \emph{Transformer Circuits}. Caliskan, Bryson \& Narayanan (2017) \emph{Science}. Gao et al.\ (2024) Scaling and evaluating sparse autoencoders, arXiv:2406.04093. Garg et al.\ (2018) \emph{PNAS}. Grave et al.\ (2018) Learning word vectors for 157 languages, \emph{LREC}. Malik et al.\ (2022) Socially aware bias measurements for Hindi, \emph{NAACL}. Rodriguez \& Spirling (2022) \emph{J.\ Politics}.\\[2mm]
+\textbf{Code:} github.com/gargi-kale/MLSSProject (Modal + PyTorch). \textbf{AI use:} code and a first draft of this poster were written with Claude (Anthropic), as allowed by the course policy; all analysis choices and text were reviewed by the author.
+}
+
+\end{columns}
+
+\end{document}
