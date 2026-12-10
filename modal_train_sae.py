@@ -61,6 +61,13 @@ def is_devanagari_word(w: str) -> bool:
         ("ऀ" <= c <= "ॿ" and c not in _DEVANAGARI_NON_LETTERS) or c in "‌‍" for c in w
     )
 
+def keep_word(w: str, lang: str) -> bool:
+    """Which vocabulary entries to keep: Devanagari-only words for hi/mr; lowercase a-z words for en."""
+    if lang == "en":
+        return w.isascii() and w.isalpha() and w.islower()
+    return is_devanagari_word(w)
+
+
 
 def load_embeddings(lang: str, devanagari_only: bool = True):
     import numpy as np
@@ -70,7 +77,7 @@ def load_embeddings(lang: str, devanagari_only: bool = True):
         words = f.read().split("\n")
     assert len(words) == X.shape[0], f"{lang}: {len(words)} words vs {X.shape[0]} vectors"
     if devanagari_only:
-        keep = np.array([is_devanagari_word(w) for w in words])
+        keep = np.array([keep_word(w, lang) for w in words])
         X, words = X[keep], [w for w, k in zip(words, keep) if k]
     return X, words
 
@@ -326,7 +333,7 @@ def run_language(lang: str, n_latents: int, k: int, seeds: int, epochs: int, val
     X_raw, words = load_embeddings(lang)
     X, mean = preprocess(X_raw)
     n = X.shape[0]
-    print(f"[{lang}] {n} Devanagari words kept out of {TOP_N}")
+    print(f"[{lang}] {n} words kept out of {TOP_N}")
 
     rng = np.random.default_rng(12345)  # same train/val split for every seed
     perm = rng.permutation(n)

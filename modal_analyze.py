@@ -59,6 +59,13 @@ def is_devanagari_word(w: str) -> bool:
         ("ऀ" <= c <= "ॿ" and c not in _DEVANAGARI_NON_LETTERS) or c in "‌‍" for c in w
     )
 
+def keep_word(w: str, lang: str) -> bool:
+    """Which vocabulary entries to keep: Devanagari-only words for hi/mr; lowercase a-z words for en."""
+    if lang == "en":
+        return w.isascii() and w.isalpha() and w.islower()
+    return is_devanagari_word(w)
+
+
 
 def load_embeddings(data_dir: str, lang: str):
     import numpy as np
@@ -66,7 +73,7 @@ def load_embeddings(data_dir: str, lang: str):
     X = np.load(f"{data_dir}/{lang}_top{TOP_N}.npy").astype(np.float32)
     with open(f"{data_dir}/{lang}_top{TOP_N}_vocab.txt", encoding="utf-8") as f:
         words = f.read().split("\n")
-    keep = np.array([is_devanagari_word(w) for w in words])
+    keep = np.array([keep_word(w, lang) for w in words])
     return X[keep], [w for w, k in zip(words, keep) if k]
 
 

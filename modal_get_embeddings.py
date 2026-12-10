@@ -25,7 +25,7 @@ image = modal.Image.debian_slim(python_version="3.11").pip_install(
 vol = modal.Volume.from_name("mlss-embeddings", create_if_missing=True)
 
 
-@app.function(image=image, volumes={"/data": vol}, memory=16384, timeout=60 * 60)
+@app.function(image=image, volumes={"/data": vol}, memory=32768, timeout=60 * 60)
 def extract(lang: str, top_n: int = TOP_N):
     import os
 
@@ -50,7 +50,7 @@ def extract(lang: str, top_n: int = TOP_N):
 
 
 @app.local_entrypoint()
-def main():
-    # Both languages run in parallel on separate containers
-    for lang, shape, first in extract.map(["hi", "mr"]):
+def main(langs: str = "hi,mr"):
+    # Languages run in parallel on separate containers.  English control:  modal run modal_get_embeddings.py --langs en
+    for lang, shape, first in extract.map([l.strip() for l in langs.split(",") if l.strip()]):
         print(f"[{lang}] saved {shape}; first words: {first}")

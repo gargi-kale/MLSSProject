@@ -278,7 +278,7 @@ def fig_weat_effects(WE, out):
     ax.invert_yaxis()
     ax.set_xlabel("effect size d   (> 0 = stereotypical direction)")
     ax.set_title("WEAT effect sizes: word-list cosine vs SAE features", loc="left", fontsize=12*plt.rcParams["font.size"]/11)
-    ax.legend(fontsize=8.5*plt.rcParams["font.size"]/11, ncol=4, loc="upper center", bbox_to_anchor=(0.5, -0.12))
+    ax.legend(fontsize=8.5*plt.rcParams["font.size"]/11, ncol=4, loc="upper center", bbox_to_anchor=(0.45, -0.2))
     ax.grid(axis="y", visible=False)
     save(fig, out, "fig6_weat_vs_sae_effects")
     return g

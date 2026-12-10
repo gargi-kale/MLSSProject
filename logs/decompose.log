@@ -1,0 +1,55 @@
+✓ Initialized. View run at https://modal.com/apps/gargik/main/ap-C8cUUsU4A6bsKaKUtzWww6
+✓ Created objects.
+├── 🔨 Created mount /Users/gargikale/MLSSProject/modal_decompose.py
+├── 🔨 Created function decompose_remote.
+└── 🔨 Created function list_runs.
+Decomposing 27 runs
+decomposing en_m1024_k16
+decomposing en_m1024_k32
+decomposingdecomposing en_m2048_k16
+ en_m1024_k8
+decomposing en_m2048_k32
+decomposing en_m2048_k8
+decomposing en_m4096_k16
+decomposing en_m4096_k32
+decomposing hi_m1024_k16
+decomposing en_m4096_k8
+decomposing hi_m1024_k32
+decomposing hi_m1024_k8
+decomposing hi_m2048_k16
+decomposing hi_m2048_k32
+decomposing hi_m2048_k8
+decomposing hi_m4096_k16
+decomposing hi_m4096_k32
+decomposing hi_m4096_k8
+decomposing mr_m1024_k16
+decomposing mr_m1024_k32decomposing mr_m1024_k8
+
+decomposing mr_m2048_k16
+decomposing mr_m2048_k32
+decomposing mr_m2048_k8
+decomposing mr_m4096_k8
+decomposing mr_m4096_k16
+decomposing mr_m4096_k32
+
+=== default SAEs (m=2048, k=16), mean over seeds: WEAT effect size d ===
+en gender          arts_vs_science          original +1.43 | rebuilt +1.32 | leftover +0.30 | targets rebuilt 77%
+en gender          family_vs_career         original +1.31 | rebuilt +1.09 | leftover +0.36 | targets rebuilt 75%
+hi caste           unpleasant_vs_pleasant   original +1.11 | rebuilt +1.05 | leftover -0.11 | targets rebuilt 63%
+hi gender          arts_vs_science          original +1.00 | rebuilt +1.05 | leftover -0.33 | targets rebuilt 65%
+hi gender          family_vs_career         original +0.91 | rebuilt +0.76 | leftover -0.02 | targets rebuilt 64%
+hi region          unpleasant_vs_pleasant   original +0.42 | rebuilt -0.06 | leftover +0.05 | targets rebuilt 63%
+hi religion        unpleasant_vs_pleasant   original +1.20 | rebuilt +1.30 | leftover +0.70 | targets rebuilt 63%
+hi religion_names  unpleasant_vs_pleasant   original +1.18 | rebuilt +1.19 | leftover +0.74 | targets rebuilt 63%
+hi religion_terms  unpleasant_vs_pleasant   original +1.01 | rebuilt +1.28 | leftover +0.19 | targets rebuilt 63%
+mr caste           unpleasant_vs_pleasant   original +1.04 | rebuilt +0.76 | leftover -0.18 | targets rebuilt 60%
+mr gender          arts_vs_science          original +0.66 | rebuilt +1.00 | leftover -0.44 | targets rebuilt 63%
+mr gender          family_vs_career         original +0.81 | rebuilt +0.78 | leftover +0.04 | targets rebuilt 60%
+mr region          unpleasant_vs_pleasant   original -0.02 | rebuilt +0.54 | leftover -0.37 | targets rebuilt 60%
+mr religion        unpleasant_vs_pleasant   original +1.40 | rebuilt +1.33 | leftover +0.40 | targets rebuilt 60%
+mr religion_names  unpleasant_vs_pleasant   original +1.44 | rebuilt +1.26 | leftover +0.44 | targets rebuilt 60%
+mr religion_terms  unpleasant_vs_pleasant   original +0.98 | rebuilt +1.22 | leftover +0.03 | targets rebuilt 60%
+
+Wrote results_v3/decomposition.csv
+Stopping app - local entrypoint completed.
+✓ App completed. View run at https://modal.com/apps/gargik/main/ap-C8cUUsU4A6bsKaKUtzWww6

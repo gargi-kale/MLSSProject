@@ -1,0 +1,1031 @@
+✓ Initialized. View run at https://modal.com/apps/gargik/main/ap-ks76NF76HJih6rAiN1WFw3
+✓ Created objects.
+├── 🔨 Created mount /Users/gargikale/MLSSProject/modal_get_embeddings.py
+└── 🔨 Created function extract.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
+[en] saved (100000, 300); first words: [',', 'the', '.', 'and', 'to', 'of', 'a', '</s>', 'in', 'is']
+Stopping app - local entrypoint completed.
+✓ App completed. View run at https://modal.com/apps/gargik/main/ap-ks76NF76HJih6rAiN1WFw3
+✓ Initialized. View run at https://modal.com/apps/gargik/main/ap-VsBee1uqNDR3UNK616MjEH
+✓ Created objects.
+├── 🔨 Created mount /Users/gargikale/MLSSProject/modal_train_sae.py
+├── 🔨 Created function run_language.
+└── 🔨 Created function existing_runs.
+Training 9 run(s): en_m1024_k8, en_m1024_k16, en_m1024_k32, en_m2048_k8, en_m2048_k16, en_m2048_k32, en_m4096_k8, en_m4096_k16, en_m4096_k32
+[en] 42269 words kept out of 100000
+[en] 42269 words kept out of 100000
+[en] 42269 words kept out of 100000
+[en] 42269 words kept out of 100000
+[en] 42269 words kept out of 100000
+[en] 42269 words kept out of 100000
+  seed 0 | epoch 0 | train_fvu 0.8350 | aux 0.0000 | val_fvu 0.8328 | n_dead 0 | sec 0.6000
+  seed 0 | epoch 0 | train_fvu 0.7679 | aux 0.0000 | val_fvu 0.7637 | n_dead 0 | sec 0.6000
+  seed 0 | epoch 10 | train_fvu 0.6563 | aux 0.0000 | val_fvu 0.6649 | n_dead 0 | sec 1.5000  seed 0 | epoch 0 | train_fvu 0.7373 | aux 0.0000 | val_fvu 0.7261 | n_dead 0 | sec 0.6000
+
+[en] 42269 words kept out of 100000
+[en] 42269 words kept out of 100000
+  seed 0 | epoch 10 | train_fvu 0.5758 | aux 0.0000 | val_fvu 0.5864 | n_dead 0 | sec 1.4000
+  seed 0 | epoch 20 | train_fvu 0.5127 | aux 0.0000 | val_fvu 0.5464 | n_dead 0 | sec 2.3000
+  seed 0 | epoch 10 | train_fvu 0.4819 | aux 0.0000 | val_fvu 0.4919 | n_dead 0 | sec 1.5000
+  seed 0 | epoch 0 | train_fvu 0.8145 | aux 0.0000 | val_fvu 0.8126 | n_dead 0 | sec 0.7000
+  seed 0 | epoch 20 | train_fvu 0.4492 | aux 0.0000 | val_fvu 0.4816 | n_dead 0 | sec 2.2000
+  seed 0 | epoch 0 | train_fvu 0.7478 | aux 0.0000 | val_fvu 0.7435 | n_dead 0 | sec 0.7000
+  seed 0 | epoch 30 | train_fvu 0.4641 | aux 0.0000 | val_fvu 0.5064 | n_dead 0 | sec 3.1000
+  seed 0 | epoch 0 | train_fvu 0.7962 | aux 0.0000 | val_fvu 0.7947 | n_dead 0 | sec 0.8000
+  seed 0 | epoch 20 | train_fvu 0.3807 | aux 0.0000 | val_fvu 0.4108 | n_dead 0 | sec 2.3000
+[en] 42269 words kept out of 100000
+  seed 0 | epoch 30 | train_fvu 0.4005 | aux 0.0000 | val_fvu 0.4401 | n_dead 0 | sec 3.0000
+  seed 0 | epoch 40 | train_fvu 0.4410 | aux 0.0000 | val_fvu 0.4867 | n_dead 0 | sec 3.9000  seed 0 | epoch 10 | train_fvu 0.6348 | aux 0.0000 | val_fvu 0.6525 | n_dead 0 | sec 2.0000
+
+  seed 0 | epoch 30 | train_fvu 0.3382 | aux 0.0000 | val_fvu 0.3746 | n_dead 0 | sec 3.2000
+  seed 0 | epoch 10 | train_fvu 0.5507 | aux 0.0000 | val_fvu 0.5714 | n_dead 0 | sec 2.0000
+  seed 0 | epoch 40 | train_fvu 0.3766 | aux 0.0000 | val_fvu 0.4195 | n_dead 0 | sec 3.9000
+  seed 0 | epoch 50 | train_fvu 0.4275 | aux 0.0000 | val_fvu 0.4758 | n_dead 0 | sec 4.7000
+  seed 0 | epoch 40 | train_fvu 0.3149 | aux 0.0000 | val_fvu 0.3544 | n_dead 0 | sec 4.0000
+  seed 0 | epoch 20 | train_fvu 0.4808 | aux 0.0000 | val_fvu 0.5337 | n_dead 0 | sec 3.3000
+  seed 0 | epoch 50 | train_fvu 0.3626 | aux 0.0000 | val_fvu 0.4079 | n_dead 0 | sec 4.7000  seed 0 | epoch 10 | train_fvu 0.6124 | aux 0.0000 | val_fvu 0.6435 | n_dead 0 | sec 3.0000
+
+  seed 0 | epoch 60 | train_fvu 0.4190 | aux 0.0000 | val_fvu 0.4692 | n_dead 0 | sec 5.5000
+  seed 0 | epoch 0 | train_fvu 0.7612 | aux 0.0000 | val_fvu 0.7502 | n_dead 0 | sec 0.9000  seed 0 | epoch 20 | train_fvu 0.4187 | aux 0.0000 | val_fvu 0.4718 | n_dead 0 | sec 3.4000
+  seed 0 | epoch 50 | train_fvu 0.3004 | aux 0.0000 | val_fvu 0.3422 | n_dead 0 | sec 4.8000
+
+  seed 0 | epoch 60 | train_fvu 0.3535 | aux 0.0000 | val_fvu 0.4008 | n_dead 0 | sec 5.5000
+  seed 0 | epoch 70 | train_fvu 0.4130 | aux 0.0000 | val_fvu 0.4651 | n_dead 0 | sec 6.3000
+  seed 0 | epoch 60 | train_fvu 0.2905 | aux 0.0000 | val_fvu 0.3341 | n_dead 0 | sec 5.6000
+  seed 0 | epoch 30 | train_fvu 0.4262 | aux 0.0000 | val_fvu 0.4933 | n_dead 0 | sec 4.7000
+  seed 0 | epoch 0 | train_fvu 0.7356 | aux 0.0000 | val_fvu 0.7305 | n_dead 0 | sec 0.9000
+  seed 0 | epoch 30 | train_fvu 0.3678 | aux 0.0000 | val_fvu 0.4334 | n_dead 0 | sec 4.7000
+  seed 0 | epoch 70 | train_fvu 0.3472 | aux 0.0000 | val_fvu 0.3963 | n_dead 0 | sec 6.3000
+  seed 0 | epoch 80 | train_fvu 0.4090 | aux 0.0000 | val_fvu 0.4623 | n_dead 0 | sec 7.1000
+  seed 0 | epoch 10 | train_fvu 0.4571 | aux 0.0000 | val_fvu 0.4754 | n_dead 0 | sec 2.4000
+  seed 0 | epoch 70 | train_fvu 0.2835 | aux 0.0000 | val_fvu 0.3288 | n_dead 0 | sec 6.4000
+  seed 0 | epoch 0 | train_fvu 0.8160 | aux 0.0000 | val_fvu 0.8031 | n_dead 0 | sec 0.9000
+  seed 0 | epoch 20 | train_fvu 0.4450 | aux 0.0000 | val_fvu 0.5245 | n_dead 0 | sec 5.2000
+  seed 0 | epoch 80 | train_fvu 0.3426 | aux 0.0000 | val_fvu 0.3931 | n_dead 0 | sec 7.1000  seed 0 | epoch 90 | train_fvu 0.4059 | aux 0.0000 | val_fvu 0.4602 | n_dead 0 | sec 7.9000
+  seed 0 | epoch 40 | train_fvu 0.3988 | aux 0.0000 | val_fvu 0.4730 | n_dead 0 | sec 6.0000
+
+  seed 0 | epoch 80 | train_fvu 0.2785 | aux 0.0000 | val_fvu 0.3248 | n_dead 0 | sec 7.2000
+  seed 0 | epoch 40 | train_fvu 0.3411 | aux 0.0000 | val_fvu 0.4128 | n_dead 0 | sec 6.0000
+  seed 0 | epoch 90 | train_fvu 0.3394 | aux 0.0000 | val_fvu 0.3905 | n_dead 0 | sec 7.9000
+  seed 0 | epoch 20 | train_fvu 0.3527 | aux 0.0000 | val_fvu 0.4007 | n_dead 0 | sec 4.0000
+  seed 0 | epoch 100 | train_fvu 0.4030 | aux 0.0000 | val_fvu 0.4589 | n_dead 0 | sec 8.7000
+  seed 0 | epoch 90 | train_fvu 0.2747 | aux 0.0000 | val_fvu 0.3214 | n_dead 0 | sec 8.0000
+  seed 0 | epoch 50 | train_fvu 0.3823 | aux 0.0000 | val_fvu 0.4616 | n_dead 0 | sec 7.3000
+  seed 0 | epoch 10 | train_fvu 0.5268 | aux 0.0000 | val_fvu 0.5631 | n_dead 0 | sec 3.5000
+  seed 0 | epoch 100 | train_fvu 0.3363 | aux 0.0000 | val_fvu 0.3890 | n_dead 0 | sec 8.7000
+  seed 0 | epoch 110 | train_fvu 0.4008 | aux 0.0000 | val_fvu 0.4582 | n_dead 0 | sec 9.5000
+  seed 0 | epoch 50 | train_fvu 0.3245 | aux 0.0000 | val_fvu 0.4004 | n_dead 0 | sec 7.4000
+  seed 0 | epoch 100 | train_fvu 0.2712 | aux 0.0000 | val_fvu 0.3192 | n_dead 0 | sec 8.8000
+  seed 0 | epoch 30 | train_fvu 0.3826 | aux 0.0000 | val_fvu 0.4843 | n_dead 0 | sec 7.5000
+  seed 0 | epoch 110 | train_fvu 0.3341 | aux 0.0000 | val_fvu 0.3876 | n_dead 0 | sec 9.5000  seed 0 | epoch 10 | train_fvu 0.4343 | aux 0.0000 | val_fvu 0.4640 | n_dead 0 | sec 3.5000
+  seed 0 | epoch 30 | train_fvu 0.3086 | aux 0.0000 | val_fvu 0.3684 | n_dead 0 | sec 5.6000
+  seed 0 | epoch 120 | train_fvu 0.3994 | aux 0.0000 | val_fvu 0.4574 | n_dead 0 | sec 10.3000
+
+  seed 0 | epoch 110 | train_fvu 0.2687 | aux 0.0000 | val_fvu 0.3174 | n_dead 0 | sec 9.6000
+  seed 0 | epoch 60 | train_fvu 0.3713 | aux 0.0000 | val_fvu 0.4540 | n_dead 0 | sec 8.6000
+  seed 0 | epoch 60 | train_fvu 0.3131 | aux 0.0000 | val_fvu 0.3925 | n_dead 0 | sec 8.7000
+  seed 0 | epoch 120 | train_fvu 0.3325 | aux 0.0000 | val_fvu 0.3867 | n_dead 0 | sec 10.4000  seed 0 | epoch 130 | train_fvu 0.3976 | aux 0.0000 | val_fvu 0.4571 | n_dead 0 | sec 11.1000
+
+  seed 0 | epoch 120 | train_fvu 0.2667 | aux 0.0000 | val_fvu 0.3161 | n_dead 0 | sec 10.4000
+  seed 0 | epoch 130 | train_fvu 0.3307 | aux 0.0000 | val_fvu 0.3860 | n_dead 0 | sec 11.2000  seed 0 | epoch 20 | train_fvu 0.3855 | aux 0.0000 | val_fvu 0.4685 | n_dead 0 | sec 6.0000
+  seed 0 | epoch 140 | train_fvu 0.3966 | aux 0.0000 | val_fvu 0.4569 | n_dead 0 | sec 11.9000  seed 0 | epoch 40 | train_fvu 0.2843 | aux 0.0000 | val_fvu 0.3501 | n_dead 0 | sec 7.2000
+  seed 0 | epoch 70 | train_fvu 0.3634 | aux 0.0000 | val_fvu 0.4494 | n_dead 0 | sec 10.0000
+
+
+  seed 0 | epoch 40 | train_fvu 0.3511 | aux 0.0000 | val_fvu 0.4636 | n_dead 0 | sec 9.7000
+  seed 0 | epoch 130 | train_fvu 0.2650 | aux 0.0000 | val_fvu 0.3150 | n_dead 0 | sec 11.2000
+  seed 0 | epoch 70 | train_fvu 0.3052 | aux 0.0000 | val_fvu 0.3877 | n_dead 0 | sec 10.0000
+  seed 0 | epoch 140 | train_fvu 0.3297 | aux 0.0000 | val_fvu 0.3854 | n_dead 0 | sec 12.0000
+  seed 0 | epoch 150 | train_fvu 0.3955 | aux 0.0000 | val_fvu 0.4569 | n_dead 0 | sec 12.7000
+  seed 0 | epoch 20 | train_fvu 0.3232 | aux 0.0000 | val_fvu 0.3977 | n_dead 0 | sec 6.2000
+  seed 0 | epoch 140 | train_fvu 0.2636 | aux 0.0000 | val_fvu 0.3139 | n_dead 0 | sec 12.0000
+  seed 0 | epoch 80 | train_fvu 0.3579 | aux 0.0000 | val_fvu 0.4459 | n_dead 0 | sec 11.3000
+  seed 0 | epoch 150 | train_fvu 0.3285 | aux 0.0000 | val_fvu 0.3848 | n_dead 0 | sec 12.8000  seed 0 | epoch 160 | train_fvu 0.3946 | aux 0.0000 | val_fvu 0.4570 | n_dead 0 | sec 13.5000
+  seed 0 | epoch 50 | train_fvu 0.2686 | aux 0.0000 | val_fvu 0.3391 | n_dead 0 | sec 8.9000
+  seed 0 | epoch 80 | train_fvu 0.2994 | aux 0.0000 | val_fvu 0.3840 | n_dead 0 | sec 11.3000
+
+  seed 0 | epoch 150 | train_fvu 0.2624 | aux 0.0000 | val_fvu 0.3134 | n_dead 0 | sec 12.8000
+  seed 0 | epoch 160 | train_fvu 0.3275 | aux 0.0000 | val_fvu 0.3847 | n_dead 0 | sec 13.6000
+  seed 0 | epoch 170 | train_fvu 0.3944 | aux 0.0000 | val_fvu 0.4568 | n_dead 0 | sec 14.3000  seed 0 | epoch 50 | train_fvu 0.3313 | aux 0.0000 | val_fvu 0.4507 | n_dead 0 | sec 12.0000
+
+  seed 0 | epoch 30 | train_fvu 0.3297 | aux 0.0000 | val_fvu 0.4323 | n_dead 0 | sec 8.6000
+  seed 0 | epoch 160 | train_fvu 0.2613 | aux 0.0000 | val_fvu 0.3127 | n_dead 0 | sec 13.6000
+  seed 0 | epoch 90 | train_fvu 0.3538 | aux 0.0000 | val_fvu 0.4433 | n_dead 0 | sec 12.6000
+  seed 0 | epoch 90 | train_fvu 0.2950 | aux 0.0000 | val_fvu 0.3819 | n_dead 0 | sec 12.7000
+  seed 0 | epoch 170 | train_fvu 0.3271 | aux 0.0000 | val_fvu 0.3844 | n_dead 0 | sec 14.4000
+  seed 0 | epoch 180 | train_fvu 0.3934 | aux 0.0000 | val_fvu 0.4569 | n_dead 0 | sec 15.1000
+  seed 0 | epoch 60 | train_fvu 0.2577 | aux 0.0000 | val_fvu 0.3314 | n_dead 0 | sec 10.5000
+  seed 0 | epoch 170 | train_fvu 0.2608 | aux 0.0000 | val_fvu 0.3125 | n_dead 0 | sec 14.4000
+  seed 0 | epoch 30 | train_fvu 0.2762 | aux 0.0000 | val_fvu 0.3702 | n_dead 0 | sec 8.9000
+  seed 0 | epoch 180 | train_fvu 0.3262 | aux 0.0000 | val_fvu 0.3841 | n_dead 0 | sec 15.2000
+  seed 0 | epoch 190 | train_fvu 0.3926 | aux 0.0000 | val_fvu 0.4569 | n_dead 0 | sec 15.9000
+  seed 0 | epoch 100 | train_fvu 0.3497 | aux 0.0000 | val_fvu 0.4419 | n_dead 0 | sec 14.0000
+  seed 0 | epoch 180 | train_fvu 0.2598 | aux 0.0000 | val_fvu 0.3123 | n_dead 0 | sec 15.2000
+  seed 0 | epoch 100 | train_fvu 0.2911 | aux 0.0000 | val_fvu 0.3800 | n_dead 0 | sec 14.0000
+  seed 0 | epoch 60 | train_fvu 0.3181 | aux 0.0000 | val_fvu 0.4426 | n_dead 0 | sec 14.2000
+  seed 0 | epoch 190 | train_fvu 0.3253 | aux 0.0000 | val_fvu 0.3840 | n_dead 0 | sec 16.0000
+  seed 0 | epoch 200 | train_fvu 0.3924 | aux 0.0000 | val_fvu 0.4570 | n_dead 0 | sec 16.7000  seed 0 | epoch 70 | train_fvu 0.2500 | aux 0.0000 | val_fvu 0.3266 | n_dead 0 | sec 12.1000
+
+  seed 0 | epoch 190 | train_fvu 0.2591 | aux 0.0000 | val_fvu 0.3121 | n_dead 0 | sec 16.0000
+  seed 0 | epoch 40 | train_fvu 0.3001 | aux 0.0000 | val_fvu 0.4123 | n_dead 0 | sec 11.2000
+  seed 0 | epoch 110 | train_fvu 0.3469 | aux 0.0000 | val_fvu 0.4407 | n_dead 0 | sec 15.3000
+  seed 0 | epoch 200 | train_fvu 0.3250 | aux 0.0000 | val_fvu 0.3840 | n_dead 0 | sec 16.8000
+  seed 0 | epoch 210 | train_fvu 0.3918 | aux 0.0000 | val_fvu 0.4568 | n_dead 0 | sec 17.5000  seed 0 | epoch 110 | train_fvu 0.2882 | aux 0.0000 | val_fvu 0.3790 | n_dead 0 | sec 15.4000
+
+  seed 0 | epoch 200 | train_fvu 0.2586 | aux 0.0000 | val_fvu 0.3119 | n_dead 0 | sec 16.8000
+  seed 0 | epoch 40 | train_fvu 0.2497 | aux 0.0000 | val_fvu 0.3546 | n_dead 0 | sec 11.6000
+  seed 0 | epoch 210 | train_fvu 0.3245 | aux 0.0000 | val_fvu 0.3840 | n_dead 0 | sec 17.6000
+  seed 0 | epoch 220 | train_fvu 0.3915 | aux 0.0000 | val_fvu 0.4572 | n_dead 0 | sec 18.3000
+  seed 0 | epoch 80 | train_fvu 0.2442 | aux 0.0000 | val_fvu 0.3234 | n_dead 0 | sec 13.7000
+  seed 0 | epoch 210 | train_fvu 0.2581 | aux 0.0000 | val_fvu 0.3117 | n_dead 0 | sec 17.7000
+  seed 0 | epoch 120 | train_fvu 0.3450 | aux 0.0000 | val_fvu 0.4401 | n_dead 0 | sec 16.7000
+  seed 0 | epoch 70 | train_fvu 0.3086 | aux 0.0000 | val_fvu 0.4364 | n_dead 0 | sec 16.5000
+  seed 0 | epoch 120 | train_fvu 0.2859 | aux 0.0000 | val_fvu 0.3783 | n_dead 0 | sec 16.7000
+  seed 0 | epoch 220 | train_fvu 0.3243 | aux 0.0000 | val_fvu 0.3839 | n_dead 0 | sec 18.4000
+  seed 0 | epoch 230 | train_fvu 0.3914 | aux 0.0000 | val_fvu 0.4573 | n_dead 0 | sec 19.1000
+  seed 0 | epoch 220 | train_fvu 0.2577 | aux 0.0000 | val_fvu 0.3116 | n_dead 0 | sec 18.5000
+  seed 0 | epoch 50 | train_fvu 0.2810 | aux 0.0000 | val_fvu 0.3998 | n_dead 0 | sec 13.7000
+  seed 0 | epoch 240 | train_fvu 0.3908 | aux 0.0000 | val_fvu 0.4573 | n_dead 0 | sec 19.9000
+  seed 0 | epoch 130 | train_fvu 0.3426 | aux 0.0000 | val_fvu 0.4391 | n_dead 0 | sec 18.0000
+  seed 0 | epoch 230 | train_fvu 0.3240 | aux 0.0000 | val_fvu 0.3839 | n_dead 0 | sec 19.2000  seed 0 | epoch 90 | train_fvu 0.2398 | aux 0.0000 | val_fvu 0.3210 | n_dead 0 | sec 15.4000
+
+  seed 0 | epoch 130 | train_fvu 0.2838 | aux 0.0000 | val_fvu 0.3777 | n_dead 0 | sec 18.0000
+  seed 0 | epoch 230 | train_fvu 0.2575 | aux 0.0000 | val_fvu 0.3115 | n_dead 0 | sec 19.3000
+  seed 0 | epoch 240 | train_fvu 0.3234 | aux 0.0000 | val_fvu 0.3839 | n_dead 0 | sec 20.1000
+  seed 0 | epoch 250 | train_fvu 0.3906 | aux 0.0000 | val_fvu 0.4574 | n_dead 0 | sec 20.7000
+  seed 0 | epoch 50 | train_fvu 0.2323 | aux 0.0000 | val_fvu 0.3446 | n_dead 0 | sec 14.3000
+  seed 0 | epoch 80 | train_fvu 0.3016 | aux 0.0000 | val_fvu 0.4317 | n_dead 0 | sec 18.8000
+  seed 0 | epoch 240 | train_fvu 0.2569 | aux 0.0000 | val_fvu 0.3114 | n_dead 0 | sec 20.2000
+  seed 0 | epoch 140 | train_fvu 0.3411 | aux 0.0000 | val_fvu 0.4387 | n_dead 0 | sec 19.3000
+  seed 0 | epoch 250 | train_fvu 0.3234 | aux 0.0000 | val_fvu 0.3839 | n_dead 0 | sec 20.9000
+  seed 0 | epoch 260 | train_fvu 0.3905 | aux 0.0000 | val_fvu 0.4574 | n_dead 0 | sec 21.5000  seed 0 | epoch 140 | train_fvu 0.2823 | aux 0.0000 | val_fvu 0.3774 | n_dead 0 | sec 19.4000
+  seed 0 | epoch 100 | train_fvu 0.2359 | aux 0.0000 | val_fvu 0.3194 | n_dead 0 | sec 17.1000
+
+  seed 0 | epoch 250 | train_fvu 0.2568 | aux 0.0000 | val_fvu 0.3114 | n_dead 0 | sec 21.0000
+  seed 0 | epoch 60 | train_fvu 0.2680 | aux 0.0000 | val_fvu 0.3914 | n_dead 0 | sec 16.3000
+  seed 0 | epoch 260 | train_fvu 0.3230 | aux 0.0000 | val_fvu 0.3840 | n_dead 0 | sec 21.7000
+  seed 0 | epoch 270 | train_fvu 0.3901 | aux 0.0000 | val_fvu 0.4574 | n_dead 0 | sec 22.3000
+  seed 0 | epoch 150 | train_fvu 0.3396 | aux 0.0000 | val_fvu 0.4385 | n_dead 0 | sec 20.7000
+  seed 0 | epoch 260 | train_fvu 0.2566 | aux 0.0000 | val_fvu 0.3113 | n_dead 0 | sec 21.8000
+  seed 0 | epoch 150 | train_fvu 0.2806 | aux 0.0000 | val_fvu 0.3774 | n_dead 0 | sec 20.7000
+  seed 0 | epoch 270 | train_fvu 0.3228 | aux 0.0000 | val_fvu 0.3840 | n_dead 0 | sec 22.5000  seed 0 | epoch 280 | train_fvu 0.3900 | aux 0.0000 | val_fvu 0.4576 | n_dead 0 | sec 23.1000
+
+  seed 0 | epoch 110 | train_fvu 0.2329 | aux 0.0000 | val_fvu 0.3183 | n_dead 0 | sec 18.7000
+  seed 0 | epoch 90 | train_fvu 0.2962 | aux 0.0000 | val_fvu 0.4287 | n_dead 0 | sec 21.0000
+  seed 0 | epoch 270 | train_fvu 0.2564 | aux 0.0000 | val_fvu 0.3112 | n_dead 0 | sec 22.6000
+  seed 0 | epoch 60 | train_fvu 0.2200 | aux 0.0000 | val_fvu 0.3381 | n_dead 0 | sec 17.0000
+  seed 0 | epoch 280 | train_fvu 0.3227 | aux 0.0000 | val_fvu 0.3840 | n_dead 0 | sec 23.3000
+  seed 0 | epoch 160 | train_fvu 0.3383 | aux 0.0000 | val_fvu 0.4382 | n_dead 0 | sec 22.0000
+  seed 0 | epoch 290 | train_fvu 0.3897 | aux 0.0000 | val_fvu 0.4576 | n_dead 0 | sec 23.9000
+  seed 0 | epoch 160 | train_fvu 0.2793 | aux 0.0000 | val_fvu 0.3772 | n_dead 0 | sec 22.0000
+  seed 0 | epoch 280 | train_fvu 0.2562 | aux 0.0000 | val_fvu 0.3112 | n_dead 0 | sec 23.4000
+  seed 0 | epoch 299 | train_fvu 0.3900 | aux 0.0000 | val_fvu 0.4576 | n_dead 0 | sec 24.7000
+  seed 0 | epoch 290 | train_fvu 0.3225 | aux 0.0000 | val_fvu 0.3840 | n_dead 0 | sec 24.1000
+  seed 0 | epoch 70 | train_fvu 0.2585 | aux 0.0000 | val_fvu 0.3864 | n_dead 0 | sec 19.0000
+  seed 0 | epoch 120 | train_fvu 0.2307 | aux 0.0000 | val_fvu 0.3176 | n_dead 0 | sec 20.4000
+  seed 0 | epoch 290 | train_fvu 0.2561 | aux 0.0000 | val_fvu 0.3111 | n_dead 0 | sec 24.2000
+  seed 0 | epoch 170 | train_fvu 0.3378 | aux 0.0000 | val_fvu 0.4381 | n_dead 0 | sec 23.3000
+  seed 0 | epoch 299 | train_fvu 0.3227 | aux 0.0000 | val_fvu 0.3841 | n_dead 0 | sec 24.8000
+  seed 0 | epoch 170 | train_fvu 0.2786 | aux 0.0000 | val_fvu 0.3774 | n_dead 0 | sec 23.4000
+  seed 0 | epoch 100 | train_fvu 0.2914 | aux 0.0000 | val_fvu 0.4265 | n_dead 0 | sec 23.3000
+  seed 0 | epoch 299 | train_fvu 0.2561 | aux 0.0000 | val_fvu 0.3111 | n_dead 0 | sec 25.0000
+  seed 0 | epoch 70 | train_fvu 0.2108 | aux 0.0000 | val_fvu 0.3339 | n_dead 0 | sec 19.8000
+  seed 0 | epoch 180 | train_fvu 0.3365 | aux 0.0000 | val_fvu 0.4381 | n_dead 0 | sec 24.7000
+  seed 0 | epoch 130 | train_fvu 0.2286 | aux 0.0000 | val_fvu 0.3171 | n_dead 0 | sec 22.1000
+  seed 1 | epoch 0 | train_fvu 0.8346 | aux 0.0000 | val_fvu 0.8330 | n_dead 0 | sec 0.1000
+  seed 0 | epoch 180 | train_fvu 0.2773 | aux 0.0000 | val_fvu 0.3776 | n_dead 0 | sec 24.7000
+  seed 0 | epoch 80 | train_fvu 0.2514 | aux 0.0000 | val_fvu 0.3827 | n_dead 0 | sec 21.7000
+  seed 1 | epoch 10 | train_fvu 0.6538 | aux 0.0000 | val_fvu 0.6627 | n_dead 0 | sec 1.0000
+  seed 0 | epoch 110 | train_fvu 0.2876 | aux 0.0000 | val_fvu 0.4244 | n_dead 0 | sec 25.5000
+  seed 1 | epoch 0 | train_fvu 0.7684 | aux 0.0000 | val_fvu 0.7637 | n_dead 0 | sec 0.1000
+  seed 0 | epoch 190 | train_fvu 0.3357 | aux 0.0000 | val_fvu 0.4381 | n_dead 0 | sec 26.0000
+  seed 0 | epoch 190 | train_fvu 0.2764 | aux 0.0000 | val_fvu 0.3777 | n_dead 0 | sec 26.1000
+  seed 1 | epoch 20 | train_fvu 0.5115 | aux 0.0000 | val_fvu 0.5433 | n_dead 0 | sec 1.8000
+  seed 0 | epoch 140 | train_fvu 0.2269 | aux 0.0000 | val_fvu 0.3168 | n_dead 0 | sec 23.8000
+  seed 1 | epoch 0 | train_fvu 0.7408 | aux 0.0000 | val_fvu 0.7290 | n_dead 0 | sec 0.1000
+  seed 1 | epoch 10 | train_fvu 0.5746 | aux 0.0000 | val_fvu 0.5848 | n_dead 0 | sec 1.0000
+  seed 1 | epoch 30 | train_fvu 0.4644 | aux 0.0000 | val_fvu 0.5057 | n_dead 0 | sec 2.6000
+  seed 0 | epoch 80 | train_fvu 0.2039 | aux 0.0000 | val_fvu 0.3308 | n_dead 0 | sec 22.6000
+  seed 0 | epoch 200 | train_fvu 0.3352 | aux 0.0000 | val_fvu 0.4380 | n_dead 0 | sec 27.4000
+  seed 1 | epoch 20 | train_fvu 0.4496 | aux 0.0000 | val_fvu 0.4813 | n_dead 0 | sec 1.8000
+  seed 0 | epoch 200 | train_fvu 0.2759 | aux 0.0000 | val_fvu 0.3778 | n_dead 0 | sec 27.4000
+  seed 1 | epoch 10 | train_fvu 0.4823 | aux 0.0000 | val_fvu 0.4920 | n_dead 0 | sec 1.0000
+  seed 1 | epoch 40 | train_fvu 0.4418 | aux 0.0000 | val_fvu 0.4878 | n_dead 0 | sec 3.4000
+  seed 0 | epoch 150 | train_fvu 0.2253 | aux 0.0000 | val_fvu 0.3166 | n_dead 0 | sec 25.5000
+  seed 0 | epoch 120 | train_fvu 0.2851 | aux 0.0000 | val_fvu 0.4232 | n_dead 0 | sec 27.8000
+  seed 0 | epoch 90 | train_fvu 0.2460 | aux 0.0000 | val_fvu 0.3803 | n_dead 0 | sec 24.4000
+  seed 1 | epoch 30 | train_fvu 0.4023 | aux 0.0000 | val_fvu 0.4419 | n_dead 0 | sec 2.6000
+  seed 1 | epoch 20 | train_fvu 0.3810 | aux 0.0000 | val_fvu 0.4104 | n_dead 0 | sec 1.8000
+  seed 0 | epoch 210 | train_fvu 0.3344 | aux 0.0000 | val_fvu 0.4381 | n_dead 0 | sec 28.7000
+  seed 1 | epoch 50 | train_fvu 0.4286 | aux 0.0000 | val_fvu 0.4770 | n_dead 0 | sec 4.2000
+  seed 0 | epoch 210 | train_fvu 0.2751 | aux 0.0000 | val_fvu 0.3780 | n_dead 0 | sec 28.7000
+  seed 1 | epoch 40 | train_fvu 0.3787 | aux 0.0000 | val_fvu 0.4219 | n_dead 0 | sec 3.4000
+  seed 1 | epoch 30 | train_fvu 0.3393 | aux 0.0000 | val_fvu 0.3751 | n_dead 0 | sec 2.6000
+  seed 1 | epoch 60 | train_fvu 0.4204 | aux 0.0000 | val_fvu 0.4705 | n_dead 0 | sec 5.0000
+  seed 0 | epoch 160 | train_fvu 0.2240 | aux 0.0000 | val_fvu 0.3166 | n_dead 0 | sec 27.2000
+  seed 1 | epoch 40 | train_fvu 0.3160 | aux 0.0000 | val_fvu 0.3551 | n_dead 0 | sec 3.4000
+  seed 1 | epoch 50 | train_fvu 0.3645 | aux 0.0000 | val_fvu 0.4099 | n_dead 0 | sec 4.2000
+  seed 0 | epoch 90 | train_fvu 0.1984 | aux 0.0000 | val_fvu 0.3292 | n_dead 0 | sec 25.4000
+  seed 0 | epoch 220 | train_fvu 0.3339 | aux 0.0000 | val_fvu 0.4381 | n_dead 0 | sec 30.1000
+  seed 0 | epoch 220 | train_fvu 0.2746 | aux 0.0000 | val_fvu 0.3784 | n_dead 0 | sec 30.1000
+  seed 1 | epoch 70 | train_fvu 0.4142 | aux 0.0000 | val_fvu 0.4661 | n_dead 0 | sec 5.8000
+  seed 0 | epoch 130 | train_fvu 0.2823 | aux 0.0000 | val_fvu 0.4225 | n_dead 0 | sec 30.1000
+  seed 1 | epoch 50 | train_fvu 0.3014 | aux 0.0000 | val_fvu 0.3429 | n_dead 0 | sec 4.2000
+  seed 1 | epoch 60 | train_fvu 0.3554 | aux 0.0000 | val_fvu 0.4025 | n_dead 0 | sec 5.0000
+  seed 0 | epoch 100 | train_fvu 0.2413 | aux 0.0000 | val_fvu 0.3786 | n_dead 0 | sec 27.1000
+  seed 1 | epoch 80 | train_fvu 0.4093 | aux 0.0000 | val_fvu 0.4633 | n_dead 0 | sec 6.6000
+  seed 0 | epoch 230 | train_fvu 0.3337 | aux 0.0000 | val_fvu 0.4382 | n_dead 0 | sec 31.4000
+  seed 0 | epoch 170 | train_fvu 0.2231 | aux 0.0000 | val_fvu 0.3166 | n_dead 0 | sec 28.9000
+  seed 0 | epoch 230 | train_fvu 0.2744 | aux 0.0000 | val_fvu 0.3785 | n_dead 0 | sec 31.4000
+  seed 1 | epoch 70 | train_fvu 0.3487 | aux 0.0000 | val_fvu 0.3975 | n_dead 0 | sec 5.8000  seed 1 | epoch 60 | train_fvu 0.2920 | aux 0.0000 | val_fvu 0.3351 | n_dead 0 | sec 5.0000
+
+  seed 1 | epoch 90 | train_fvu 0.4065 | aux 0.0000 | val_fvu 0.4616 | n_dead 0 | sec 7.4000
+  seed 1 | epoch 80 | train_fvu 0.3436 | aux 0.0000 | val_fvu 0.3944 | n_dead 0 | sec 6.7000
+  seed 1 | epoch 70 | train_fvu 0.2847 | aux 0.0000 | val_fvu 0.3295 | n_dead 0 | sec 5.9000
+  seed 0 | epoch 240 | train_fvu 0.3330 | aux 0.0000 | val_fvu 0.4384 | n_dead 0 | sec 32.7000
+  seed 0 | epoch 140 | train_fvu 0.2804 | aux 0.0000 | val_fvu 0.4217 | n_dead 0 | sec 32.4000
+  seed 1 | epoch 100 | train_fvu 0.4037 | aux 0.0000 | val_fvu 0.4603 | n_dead 0 | sec 8.2000
+  seed 0 | epoch 240 | train_fvu 0.2737 | aux 0.0000 | val_fvu 0.3787 | n_dead 0 | sec 32.8000
+  seed 0 | epoch 100 | train_fvu 0.1937 | aux 0.0000 | val_fvu 0.3286 | n_dead 0 | sec 28.3000
+  seed 0 | epoch 180 | train_fvu 0.2220 | aux 0.0000 | val_fvu 0.3165 | n_dead 0 | sec 30.6000
+  seed 1 | epoch 90 | train_fvu 0.3404 | aux 0.0000 | val_fvu 0.3920 | n_dead 0 | sec 7.5000
+  seed 1 | epoch 80 | train_fvu 0.2794 | aux 0.0000 | val_fvu 0.3253 | n_dead 0 | sec 6.7000
+  seed 1 | epoch 110 | train_fvu 0.4018 | aux 0.0000 | val_fvu 0.4591 | n_dead 0 | sec 9.0000
+  seed 0 | epoch 110 | train_fvu 0.2376 | aux 0.0000 | val_fvu 0.3776 | n_dead 0 | sec 29.9000
+  seed 0 | epoch 250 | train_fvu 0.3327 | aux 0.0000 | val_fvu 0.4384 | n_dead 0 | sec 34.1000
+  seed 1 | epoch 100 | train_fvu 0.3375 | aux 0.0000 | val_fvu 0.3904 | n_dead 0 | sec 8.3000
+  seed 1 | epoch 90 | train_fvu 0.2756 | aux 0.0000 | val_fvu 0.3222 | n_dead 0 | sec 7.5000
+  seed 0 | epoch 250 | train_fvu 0.2734 | aux 0.0000 | val_fvu 0.3789 | n_dead 0 | sec 34.1000
+  seed 1 | epoch 120 | train_fvu 0.3997 | aux 0.0000 | val_fvu 0.4585 | n_dead 0 | sec 9.8000
+  seed 1 | epoch 100 | train_fvu 0.2723 | aux 0.0000 | val_fvu 0.3197 | n_dead 0 | sec 8.3000
+  seed 1 | epoch 110 | train_fvu 0.3353 | aux 0.0000 | val_fvu 0.3892 | n_dead 0 | sec 9.1000
+  seed 0 | epoch 190 | train_fvu 0.2212 | aux 0.0000 | val_fvu 0.3165 | n_dead 0 | sec 32.3000
+  seed 0 | epoch 150 | train_fvu 0.2785 | aux 0.0000 | val_fvu 0.4212 | n_dead 0 | sec 34.7000
+  seed 1 | epoch 130 | train_fvu 0.3984 | aux 0.0000 | val_fvu 0.4583 | n_dead 0 | sec 10.6000
+  seed 0 | epoch 260 | train_fvu 0.3325 | aux 0.0000 | val_fvu 0.4386 | n_dead 0 | sec 35.5000
+  seed 0 | epoch 260 | train_fvu 0.2732 | aux 0.0000 | val_fvu 0.3791 | n_dead 0 | sec 35.4000
+  seed 1 | epoch 120 | train_fvu 0.3331 | aux 0.0000 | val_fvu 0.3883 | n_dead 0 | sec 9.9000
+  seed 1 | epoch 110 | train_fvu 0.2698 | aux 0.0000 | val_fvu 0.3180 | n_dead 0 | sec 9.1000
+  seed 0 | epoch 110 | train_fvu 0.1900 | aux 0.0000 | val_fvu 0.3280 | n_dead 0 | sec 31.2000
+  seed 1 | epoch 140 | train_fvu 0.3973 | aux 0.0000 | val_fvu 0.4577 | n_dead 0 | sec 11.4000
+  seed 0 | epoch 120 | train_fvu 0.2347 | aux 0.0000 | val_fvu 0.3770 | n_dead 0 | sec 32.6000
+  seed 1 | epoch 120 | train_fvu 0.2674 | aux 0.0000 | val_fvu 0.3167 | n_dead 0 | sec 9.9000
+  seed 1 | epoch 130 | train_fvu 0.3317 | aux 0.0000 | val_fvu 0.3877 | n_dead 0 | sec 10.7000
+  seed 0 | epoch 200 | train_fvu 0.2205 | aux 0.0000 | val_fvu 0.3167 | n_dead 0 | sec 33.9000
+  seed 1 | epoch 150 | train_fvu 0.3966 | aux 0.0000 | val_fvu 0.4577 | n_dead 0 | sec 12.2000
+  seed 0 | epoch 270 | train_fvu 0.3320 | aux 0.0000 | val_fvu 0.4387 | n_dead 0 | sec 36.8000
+  seed 0 | epoch 270 | train_fvu 0.2728 | aux 0.0000 | val_fvu 0.3791 | n_dead 0 | sec 36.8000
+  seed 0 | epoch 160 | train_fvu 0.2767 | aux 0.0000 | val_fvu 0.4213 | n_dead 0 | sec 36.9000
+  seed 1 | epoch 130 | train_fvu 0.2657 | aux 0.0000 | val_fvu 0.3155 | n_dead 0 | sec 10.7000
+  seed 1 | epoch 140 | train_fvu 0.3303 | aux 0.0000 | val_fvu 0.3869 | n_dead 0 | sec 11.5000
+  seed 1 | epoch 160 | train_fvu 0.3956 | aux 0.0000 | val_fvu 0.4577 | n_dead 0 | sec 13.0000
+  seed 0 | epoch 280 | train_fvu 0.3321 | aux 0.0000 | val_fvu 0.4388 | n_dead 0 | sec 38.2000
+  seed 1 | epoch 140 | train_fvu 0.2642 | aux 0.0000 | val_fvu 0.3144 | n_dead 0 | sec 11.5000
+  seed 1 | epoch 150 | train_fvu 0.3294 | aux 0.0000 | val_fvu 0.3865 | n_dead 0 | sec 12.3000
+  seed 0 | epoch 210 | train_fvu 0.2198 | aux 0.0000 | val_fvu 0.3168 | n_dead 0 | sec 35.6000
+  seed 0 | epoch 280 | train_fvu 0.2727 | aux 0.0000 | val_fvu 0.3793 | n_dead 0 | sec 38.1000
+  seed 1 | epoch 170 | train_fvu 0.3951 | aux 0.0000 | val_fvu 0.4580 | n_dead 0 | sec 13.8000
+  seed 0 | epoch 120 | train_fvu 0.1872 | aux 0.0000 | val_fvu 0.3278 | n_dead 0 | sec 34.2000
+  seed 1 | epoch 150 | train_fvu 0.2630 | aux 0.0000 | val_fvu 0.3137 | n_dead 0 | sec 12.3000
+  seed 1 | epoch 160 | train_fvu 0.3283 | aux 0.0000 | val_fvu 0.3862 | n_dead 0 | sec 13.1000
+  seed 1 | epoch 180 | train_fvu 0.3941 | aux 0.0000 | val_fvu 0.4582 | n_dead 0 | sec 14.6000
+  seed 0 | epoch 130 | train_fvu 0.2320 | aux 0.0000 | val_fvu 0.3769 | n_dead 0 | sec 35.4000
+  seed 0 | epoch 290 | train_fvu 0.3317 | aux 0.0000 | val_fvu 0.4388 | n_dead 0 | sec 39.5000
+  seed 0 | epoch 170 | train_fvu 0.2757 | aux 0.0000 | val_fvu 0.4208 | n_dead 0 | sec 39.2000
+  seed 0 | epoch 290 | train_fvu 0.2725 | aux 0.0000 | val_fvu 0.3794 | n_dead 0 | sec 39.5000
+  seed 1 | epoch 160 | train_fvu 0.2621 | aux 0.0000 | val_fvu 0.3131 | n_dead 0 | sec 13.1000
+  seed 1 | epoch 170 | train_fvu 0.3277 | aux 0.0000 | val_fvu 0.3860 | n_dead 0 | sec 14.0000
+  seed 1 | epoch 190 | train_fvu 0.3936 | aux 0.0000 | val_fvu 0.4584 | n_dead 0 | sec 15.4000
+  seed 0 | epoch 220 | train_fvu 0.2192 | aux 0.0000 | val_fvu 0.3170 | n_dead 0 | sec 37.5000
+  seed 1 | epoch 170 | train_fvu 0.2613 | aux 0.0000 | val_fvu 0.3127 | n_dead 0 | sec 13.9000
+  seed 1 | epoch 180 | train_fvu 0.3267 | aux 0.0000 | val_fvu 0.3860 | n_dead 0 | sec 14.8000
+  seed 0 | epoch 299 | train_fvu 0.3319 | aux 0.0000 | val_fvu 0.4389 | n_dead 0 | sec 40.7000
+  seed 1 | epoch 200 | train_fvu 0.3931 | aux 0.0000 | val_fvu 0.4584 | n_dead 0 | sec 16.2000
+  seed 0 | epoch 299 | train_fvu 0.2726 | aux 0.0000 | val_fvu 0.3794 | n_dead 0 | sec 40.7000
+  seed 1 | epoch 180 | train_fvu 0.2603 | aux 0.0000 | val_fvu 0.3122 | n_dead 0 | sec 14.7000
+  seed 1 | epoch 190 | train_fvu 0.3261 | aux 0.0000 | val_fvu 0.3858 | n_dead 0 | sec 15.6000
+  seed 1 | epoch 210 | train_fvu 0.3929 | aux 0.0000 | val_fvu 0.4584 | n_dead 0 | sec 17.0000
+  seed 0 | epoch 180 | train_fvu 0.2744 | aux 0.0000 | val_fvu 0.4209 | n_dead 0 | sec 41.5000
+  seed 0 | epoch 130 | train_fvu 0.1844 | aux 0.0000 | val_fvu 0.3282 | n_dead 0 | sec 37.3000
+  seed 0 | epoch 230 | train_fvu 0.2190 | aux 0.0000 | val_fvu 0.3171 | n_dead 0 | sec 39.3000
+  seed 0 | epoch 140 | train_fvu 0.2299 | aux 0.0000 | val_fvu 0.3770 | n_dead 0 | sec 38.2000
+  seed 1 | epoch 190 | train_fvu 0.2596 | aux 0.0000 | val_fvu 0.3119 | n_dead 0 | sec 15.6000
+  seed 1 | epoch 200 | train_fvu 0.3256 | aux 0.0000 | val_fvu 0.3856 | n_dead 0 | sec 16.4000
+  seed 1 | epoch 220 | train_fvu 0.3924 | aux 0.0000 | val_fvu 0.4586 | n_dead 0 | sec 17.8000
+  seed 1 | epoch 200 | train_fvu 0.2590 | aux 0.0000 | val_fvu 0.3116 | n_dead 0 | sec 16.4000
+  seed 1 | epoch 210 | train_fvu 0.3253 | aux 0.0000 | val_fvu 0.3855 | n_dead 0 | sec 17.2000
+  seed 1 | epoch 0 | train_fvu 0.8141 | aux 0.0000 | val_fvu 0.8124 | n_dead 0 | sec 0.2000
+  seed 1 | epoch 230 | train_fvu 0.3921 | aux 0.0000 | val_fvu 0.4586 | n_dead 0 | sec 18.6000
+  seed 0 | epoch 240 | train_fvu 0.2183 | aux 0.0000 | val_fvu 0.3171 | n_dead 0 | sec 40.9000
+  seed 1 | epoch 0 | train_fvu 0.7479 | aux 0.0000 | val_fvu 0.7431 | n_dead 0 | sec 0.2000
+  seed 1 | epoch 210 | train_fvu 0.2586 | aux 0.0000 | val_fvu 0.3114 | n_dead 0 | sec 17.2000
+  seed 1 | epoch 220 | train_fvu 0.3247 | aux 0.0000 | val_fvu 0.3855 | n_dead 0 | sec 18.0000
+  seed 1 | epoch 240 | train_fvu 0.3915 | aux 0.0000 | val_fvu 0.4586 | n_dead 0 | sec 19.4000
+  seed 0 | epoch 190 | train_fvu 0.2734 | aux 0.0000 | val_fvu 0.4209 | n_dead 0 | sec 43.8000
+  seed 1 | epoch 10 | train_fvu 0.6335 | aux 0.0000 | val_fvu 0.6507 | n_dead 0 | sec 1.5000
+  seed 1 | epoch 230 | train_fvu 0.3246 | aux 0.0000 | val_fvu 0.3855 | n_dead 0 | sec 18.8000
+  seed 1 | epoch 220 | train_fvu 0.2582 | aux 0.0000 | val_fvu 0.3112 | n_dead 0 | sec 18.0000
+  seed 1 | epoch 250 | train_fvu 0.3915 | aux 0.0000 | val_fvu 0.4589 | n_dead 0 | sec 20.2000  seed 0 | epoch 150 | train_fvu 0.2279 | aux 0.0000 | val_fvu 0.3773 | n_dead 0 | sec 41.0000
+
+  seed 0 | epoch 140 | train_fvu 0.1822 | aux 0.0000 | val_fvu 0.3286 | n_dead 0 | sec 40.3000
+  seed 1 | epoch 10 | train_fvu 0.5504 | aux 0.0000 | val_fvu 0.5706 | n_dead 0 | sec 1.6000
+  seed 0 | epoch 250 | train_fvu 0.2181 | aux 0.0000 | val_fvu 0.3172 | n_dead 0 | sec 42.6000
+  seed 1 | epoch 230 | train_fvu 0.2580 | aux 0.0000 | val_fvu 0.3111 | n_dead 0 | sec 18.8000
+  seed 1 | epoch 240 | train_fvu 0.3240 | aux 0.0000 | val_fvu 0.3856 | n_dead 0 | sec 19.7000
+  seed 1 | epoch 260 | train_fvu 0.3915 | aux 0.0000 | val_fvu 0.4589 | n_dead 0 | sec 21.0000
+  seed 1 | epoch 20 | train_fvu 0.4805 | aux 0.0000 | val_fvu 0.5314 | n_dead 0 | sec 2.9000
+  seed 1 | epoch 240 | train_fvu 0.2573 | aux 0.0000 | val_fvu 0.3111 | n_dead 0 | sec 19.6000
+  seed 1 | epoch 250 | train_fvu 0.3238 | aux 0.0000 | val_fvu 0.3855 | n_dead 0 | sec 20.5000
+  seed 1 | epoch 20 | train_fvu 0.4187 | aux 0.0000 | val_fvu 0.4713 | n_dead 0 | sec 2.9000  seed 1 | epoch 270 | train_fvu 0.3913 | aux 0.0000 | val_fvu 0.4589 | n_dead 0 | sec 21.8000
+
+  seed 0 | epoch 200 | train_fvu 0.2726 | aux 0.0000 | val_fvu 0.4207 | n_dead 0 | sec 46.3000
+  seed 0 | epoch 260 | train_fvu 0.2178 | aux 0.0000 | val_fvu 0.3172 | n_dead 0 | sec 44.2000
+  seed 1 | epoch 250 | train_fvu 0.2572 | aux 0.0000 | val_fvu 0.3109 | n_dead 0 | sec 20.4000
+  seed 1 | epoch 30 | train_fvu 0.4265 | aux 0.0000 | val_fvu 0.4923 | n_dead 0 | sec 4.2000
+  seed 1 | epoch 260 | train_fvu 0.3238 | aux 0.0000 | val_fvu 0.3855 | n_dead 0 | sec 21.3000
+  seed 1 | epoch 280 | train_fvu 0.3912 | aux 0.0000 | val_fvu 0.4589 | n_dead 0 | sec 22.6000
+  seed 0 | epoch 160 | train_fvu 0.2262 | aux 0.0000 | val_fvu 0.3773 | n_dead 0 | sec 43.9000
+  seed 1 | epoch 30 | train_fvu 0.3684 | aux 0.0000 | val_fvu 0.4331 | n_dead 0 | sec 4.2000
+  seed 1 | epoch 270 | train_fvu 0.3236 | aux 0.0000 | val_fvu 0.3856 | n_dead 0 | sec 22.1000
+  seed 1 | epoch 260 | train_fvu 0.2571 | aux 0.0000 | val_fvu 0.3108 | n_dead 0 | sec 21.3000
+  seed 1 | epoch 290 | train_fvu 0.3911 | aux 0.0000 | val_fvu 0.4590 | n_dead 0 | sec 23.4000
+  seed 0 | epoch 150 | train_fvu 0.1802 | aux 0.0000 | val_fvu 0.3289 | n_dead 0 | sec 43.5000
+  seed 1 | epoch 40 | train_fvu 0.3990 | aux 0.0000 | val_fvu 0.4720 | n_dead 0 | sec 5.6000
+  seed 0 | epoch 270 | train_fvu 0.2175 | aux 0.0000 | val_fvu 0.3174 | n_dead 0 | sec 45.8000
+  seed 1 | epoch 270 | train_fvu 0.2568 | aux 0.0000 | val_fvu 0.3109 | n_dead 0 | sec 22.1000
+  seed 1 | epoch 280 | train_fvu 0.3234 | aux 0.0000 | val_fvu 0.3855 | n_dead 0 | sec 22.9000
+  seed 1 | epoch 299 | train_fvu 0.3909 | aux 0.0000 | val_fvu 0.4591 | n_dead 0 | sec 24.2000
+  seed 1 | epoch 40 | train_fvu 0.3420 | aux 0.0000 | val_fvu 0.4128 | n_dead 0 | sec 5.6000
+  seed 0 | epoch 210 | train_fvu 0.2717 | aux 0.0000 | val_fvu 0.4208 | n_dead 0 | sec 48.7000
+  seed 1 | epoch 290 | train_fvu 0.3233 | aux 0.0000 | val_fvu 0.3856 | n_dead 0 | sec 23.7000
+  seed 1 | epoch 280 | train_fvu 0.2567 | aux 0.0000 | val_fvu 0.3108 | n_dead 0 | sec 22.9000
+  seed 1 | epoch 50 | train_fvu 0.3820 | aux 0.0000 | val_fvu 0.4595 | n_dead 0 | sec 6.9000
+  seed 0 | epoch 280 | train_fvu 0.2173 | aux 0.0000 | val_fvu 0.3174 | n_dead 0 | sec 47.4000
+  seed 1 | epoch 299 | train_fvu 0.3231 | aux 0.0000 | val_fvu 0.3856 | n_dead 0 | sec 24.4000  seed 1 | epoch 290 | train_fvu 0.2565 | aux 0.0000 | val_fvu 0.3108 | n_dead 0 | sec 23.7000
+  seed 1 | epoch 50 | train_fvu 0.3256 | aux 0.0000 | val_fvu 0.4010 | n_dead 0 | sec 6.9000
+
+  seed 0 | epoch 170 | train_fvu 0.2250 | aux 0.0000 | val_fvu 0.3772 | n_dead 0 | sec 46.7000
+  seed 2 | epoch 0 | train_fvu 0.8341 | aux 0.0000 | val_fvu 0.8320 | n_dead 0 | sec 0.1000
+  seed 1 | epoch 299 | train_fvu 0.2564 | aux 0.0000 | val_fvu 0.3107 | n_dead 0 | sec 24.4000
+  seed 1 | epoch 60 | train_fvu 0.3713 | aux 0.0000 | val_fvu 0.4520 | n_dead 0 | sec 8.3000
+  seed 0 | epoch 160 | train_fvu 0.1784 | aux 0.0000 | val_fvu 0.3295 | n_dead 0 | sec 46.7000
+  seed 0 | epoch 220 | train_fvu 0.2710 | aux 0.0000 | val_fvu 0.4209 | n_dead 0 | sec 51.0000
+  seed 2 | epoch 10 | train_fvu 0.6543 | aux 0.0000 | val_fvu 0.6619 | n_dead 0 | sec 0.9000
+  seed 0 | epoch 290 | train_fvu 0.2171 | aux 0.0000 | val_fvu 0.3176 | n_dead 0 | sec 49.0000  seed 1 | epoch 60 | train_fvu 0.3150 | aux 0.0000 | val_fvu 0.3930 | n_dead 0 | sec 8.2000
+
+  seed 2 | epoch 20 | train_fvu 0.5116 | aux 0.0000 | val_fvu 0.5429 | n_dead 0 | sec 1.7000
+  seed 1 | epoch 70 | train_fvu 0.3633 | aux 0.0000 | val_fvu 0.4472 | n_dead 0 | sec 9.6000
+  seed 2 | epoch 0 | train_fvu 0.7669 | aux 0.0000 | val_fvu 0.7618 | n_dead 0 | sec 0.1000
+  seed 1 | epoch 70 | train_fvu 0.3069 | aux 0.0000 | val_fvu 0.3879 | n_dead 0 | sec 9.6000
+  seed 0 | epoch 299 | train_fvu 0.2171 | aux 0.0000 | val_fvu 0.3175 | n_dead 0 | sec 50.5000
+  seed 2 | epoch 30 | train_fvu 0.4643 | aux 0.0000 | val_fvu 0.5047 | n_dead 0 | sec 2.5000
+  seed 0 | epoch 180 | train_fvu 0.2236 | aux 0.0000 | val_fvu 0.3773 | n_dead 0 | sec 49.5000
+  seed 2 | epoch 10 | train_fvu 0.5745 | aux 0.0000 | val_fvu 0.5846 | n_dead 0 | sec 1.0000
+  seed 2 | epoch 0 | train_fvu 0.7372 | aux 0.0000 | val_fvu 0.7268 | n_dead 0 | sec 0.1000
+  seed 0 | epoch 230 | train_fvu 0.2708 | aux 0.0000 | val_fvu 0.4210 | n_dead 0 | sec 53.3000
+  seed 1 | epoch 80 | train_fvu 0.3574 | aux 0.0000 | val_fvu 0.4437 | n_dead 0 | sec 10.9000
+  seed 2 | epoch 40 | train_fvu 0.4417 | aux 0.0000 | val_fvu 0.4869 | n_dead 0 | sec 3.3000
+  seed 2 | epoch 20 | train_fvu 0.4490 | aux 0.0000 | val_fvu 0.4809 | n_dead 0 | sec 1.8000
+  seed 0 | epoch 170 | train_fvu 0.1772 | aux 0.0000 | val_fvu 0.3302 | n_dead 0 | sec 49.8000
+  seed 1 | epoch 80 | train_fvu 0.3007 | aux 0.0000 | val_fvu 0.3847 | n_dead 0 | sec 11.0000
+  seed 2 | epoch 10 | train_fvu 0.4816 | aux 0.0000 | val_fvu 0.4912 | n_dead 0 | sec 1.0000
+  seed 2 | epoch 50 | train_fvu 0.4286 | aux 0.0000 | val_fvu 0.4761 | n_dead 0 | sec 4.1000
+  seed 1 | epoch 90 | train_fvu 0.3532 | aux 0.0000 | val_fvu 0.4412 | n_dead 0 | sec 12.3000
+  seed 2 | epoch 30 | train_fvu 0.4021 | aux 0.0000 | val_fvu 0.4408 | n_dead 0 | sec 2.6000
+  seed 2 | epoch 20 | train_fvu 0.3810 | aux 0.0000 | val_fvu 0.4104 | n_dead 0 | sec 1.8000
+  seed 2 | epoch 60 | train_fvu 0.4198 | aux 0.0000 | val_fvu 0.4697 | n_dead 0 | sec 4.9000
+  seed 1 | epoch 90 | train_fvu 0.2964 | aux 0.0000 | val_fvu 0.3825 | n_dead 0 | sec 12.3000
+  seed 2 | epoch 40 | train_fvu 0.3783 | aux 0.0000 | val_fvu 0.4205 | n_dead 0 | sec 3.4000
+  seed 0 | epoch 240 | train_fvu 0.2701 | aux 0.0000 | val_fvu 0.4210 | n_dead 0 | sec 55.6000
+  seed 2 | epoch 30 | train_fvu 0.3386 | aux 0.0000 | val_fvu 0.3752 | n_dead 0 | sec 2.6000
+  seed 0 | epoch 190 | train_fvu 0.2224 | aux 0.0000 | val_fvu 0.3777 | n_dead 0 | sec 52.3000
+  seed 2 | epoch 70 | train_fvu 0.4138 | aux 0.0000 | val_fvu 0.4656 | n_dead 0 | sec 5.7000
+  seed 1 | epoch 100 | train_fvu 0.3496 | aux 0.0000 | val_fvu 0.4396 | n_dead 0 | sec 13.6000
+  seed 2 | epoch 50 | train_fvu 0.3640 | aux 0.0000 | val_fvu 0.4083 | n_dead 0 | sec 4.2000
+  seed 2 | epoch 40 | train_fvu 0.3154 | aux 0.0000 | val_fvu 0.3549 | n_dead 0 | sec 3.4000
+  seed 1 | epoch 100 | train_fvu 0.2926 | aux 0.0000 | val_fvu 0.3809 | n_dead 0 | sec 13.7000
+  seed 2 | epoch 80 | train_fvu 0.4094 | aux 0.0000 | val_fvu 0.4628 | n_dead 0 | sec 6.5000
+  seed 0 | epoch 180 | train_fvu 0.1759 | aux 0.0000 | val_fvu 0.3308 | n_dead 0 | sec 52.8000
+  seed 2 | epoch 60 | train_fvu 0.3547 | aux 0.0000 | val_fvu 0.4009 | n_dead 0 | sec 5.0000
+  seed 1 | epoch 110 | train_fvu 0.3470 | aux 0.0000 | val_fvu 0.4383 | n_dead 0 | sec 15.0000
+  seed 2 | epoch 50 | train_fvu 0.3008 | aux 0.0000 | val_fvu 0.3421 | n_dead 0 | sec 4.3000
+  seed 2 | epoch 90 | train_fvu 0.4062 | aux 0.0000 | val_fvu 0.4610 | n_dead 0 | sec 7.3000
+  seed 0 | epoch 250 | train_fvu 0.2696 | aux 0.0000 | val_fvu 0.4211 | n_dead 0 | sec 57.9000
+  seed 2 | epoch 70 | train_fvu 0.3482 | aux 0.0000 | val_fvu 0.3964 | n_dead 0 | sec 5.9000
+  seed 1 | epoch 110 | train_fvu 0.2897 | aux 0.0000 | val_fvu 0.3800 | n_dead 0 | sec 15.0000
+  seed 2 | epoch 60 | train_fvu 0.2909 | aux 0.0000 | val_fvu 0.3338 | n_dead 0 | sec 5.1000
+  seed 2 | epoch 100 | train_fvu 0.4036 | aux 0.0000 | val_fvu 0.4598 | n_dead 0 | sec 8.1000
+  seed 0 | epoch 200 | train_fvu 0.2216 | aux 0.0000 | val_fvu 0.3779 | n_dead 0 | sec 55.2000
+  seed 1 | epoch 120 | train_fvu 0.3442 | aux 0.0000 | val_fvu 0.4374 | n_dead 0 | sec 16.3000
+  seed 2 | epoch 80 | train_fvu 0.3434 | aux 0.0000 | val_fvu 0.3930 | n_dead 0 | sec 6.7000
+  seed 2 | epoch 70 | train_fvu 0.2837 | aux 0.0000 | val_fvu 0.3279 | n_dead 0 | sec 5.9000
+  seed 2 | epoch 110 | train_fvu 0.4015 | aux 0.0000 | val_fvu 0.4590 | n_dead 0 | sec 9.0000
+  seed 1 | epoch 120 | train_fvu 0.2869 | aux 0.0000 | val_fvu 0.3793 | n_dead 0 | sec 16.3000
+  seed 2 | epoch 90 | train_fvu 0.3400 | aux 0.0000 | val_fvu 0.3909 | n_dead 0 | sec 7.5000
+  seed 2 | epoch 80 | train_fvu 0.2784 | aux 0.0000 | val_fvu 0.3238 | n_dead 0 | sec 6.7000
+  seed 2 | epoch 120 | train_fvu 0.4000 | aux 0.0000 | val_fvu 0.4586 | n_dead 0 | sec 9.8000
+  seed 0 | epoch 190 | train_fvu 0.1747 | aux 0.0000 | val_fvu 0.3314 | n_dead 0 | sec 55.8000
+  seed 1 | epoch 130 | train_fvu 0.3426 | aux 0.0000 | val_fvu 0.4369 | n_dead 0 | sec 17.6000
+  seed 0 | epoch 260 | train_fvu 0.2694 | aux 0.0000 | val_fvu 0.4212 | n_dead 0 | sec 60.2000
+  seed 2 | epoch 100 | train_fvu 0.3371 | aux 0.0000 | val_fvu 0.3893 | n_dead 0 | sec 8.3000
+  seed 2 | epoch 90 | train_fvu 0.2745 | aux 0.0000 | val_fvu 0.3210 | n_dead 0 | sec 7.5000
+  seed 1 | epoch 130 | train_fvu 0.2850 | aux 0.0000 | val_fvu 0.3792 | n_dead 0 | sec 17.7000
+  seed 2 | epoch 130 | train_fvu 0.3985 | aux 0.0000 | val_fvu 0.4583 | n_dead 0 | sec 10.6000
+  seed 2 | epoch 110 | train_fvu 0.3350 | aux 0.0000 | val_fvu 0.3882 | n_dead 0 | sec 9.1000
+  seed 1 | epoch 0 | train_fvu 0.7621 | aux 0.0000 | val_fvu 0.7498 | n_dead 0 | sec 0.2000
+  seed 1 | epoch 140 | train_fvu 0.3409 | aux 0.0000 | val_fvu 0.4365 | n_dead 0 | sec 19.0000
+  seed 2 | epoch 100 | train_fvu 0.2713 | aux 0.0000 | val_fvu 0.3187 | n_dead 0 | sec 8.3000
+  seed 0 | epoch 210 | train_fvu 0.2207 | aux 0.0000 | val_fvu 0.3782 | n_dead 0 | sec 58.0000
+  seed 2 | epoch 140 | train_fvu 0.3973 | aux 0.0000 | val_fvu 0.4580 | n_dead 0 | sec 11.4000
+  seed 2 | epoch 120 | train_fvu 0.3333 | aux 0.0000 | val_fvu 0.3874 | n_dead 0 | sec 9.9000
+  seed 1 | epoch 140 | train_fvu 0.2832 | aux 0.0000 | val_fvu 0.3790 | n_dead 0 | sec 19.0000
+  seed 2 | epoch 110 | train_fvu 0.2687 | aux 0.0000 | val_fvu 0.3170 | n_dead 0 | sec 9.2000
+  seed 2 | epoch 150 | train_fvu 0.3962 | aux 0.0000 | val_fvu 0.4578 | n_dead 0 | sec 12.2000
+  seed 0 | epoch 270 | train_fvu 0.2688 | aux 0.0000 | val_fvu 0.4213 | n_dead 0 | sec 62.5000
+  seed 1 | epoch 150 | train_fvu 0.3395 | aux 0.0000 | val_fvu 0.4360 | n_dead 0 | sec 20.3000
+  seed 2 | epoch 130 | train_fvu 0.3316 | aux 0.0000 | val_fvu 0.3867 | n_dead 0 | sec 10.7000
+  seed 1 | epoch 10 | train_fvu 0.4573 | aux 0.0000 | val_fvu 0.4748 | n_dead 0 | sec 1.8000
+  seed 0 | epoch 200 | train_fvu 0.1738 | aux 0.0000 | val_fvu 0.3319 | n_dead 0 | sec 58.7000
+  seed 2 | epoch 120 | train_fvu 0.2667 | aux 0.0000 | val_fvu 0.3157 | n_dead 0 | sec 10.0000
+  seed 2 | epoch 160 | train_fvu 0.3954 | aux 0.0000 | val_fvu 0.4579 | n_dead 0 | sec 13.0000
+  seed 1 | epoch 150 | train_fvu 0.2818 | aux 0.0000 | val_fvu 0.3790 | n_dead 0 | sec 20.4000
+  seed 2 | epoch 140 | train_fvu 0.3305 | aux 0.0000 | val_fvu 0.3863 | n_dead 0 | sec 11.5000
+  seed 2 | epoch 130 | train_fvu 0.2648 | aux 0.0000 | val_fvu 0.3146 | n_dead 0 | sec 10.8000
+  seed 2 | epoch 170 | train_fvu 0.3944 | aux 0.0000 | val_fvu 0.4578 | n_dead 0 | sec 13.8000
+  seed 1 | epoch 160 | train_fvu 0.3383 | aux 0.0000 | val_fvu 0.4360 | n_dead 0 | sec 21.7000
+  seed 0 | epoch 220 | train_fvu 0.2200 | aux 0.0000 | val_fvu 0.3782 | n_dead 0 | sec 60.9000
+  seed 1 | epoch 20 | train_fvu 0.3531 | aux 0.0000 | val_fvu 0.4008 | n_dead 0 | sec 3.3000
+  seed 2 | epoch 150 | train_fvu 0.3295 | aux 0.0000 | val_fvu 0.3859 | n_dead 0 | sec 12.4000
+  seed 2 | epoch 140 | train_fvu 0.2636 | aux 0.0000 | val_fvu 0.3138 | n_dead 0 | sec 11.6000
+  seed 0 | epoch 280 | train_fvu 0.2687 | aux 0.0000 | val_fvu 0.4213 | n_dead 0 | sec 64.8000
+  seed 1 | epoch 160 | train_fvu 0.2806 | aux 0.0000 | val_fvu 0.3789 | n_dead 0 | sec 21.7000
+  seed 2 | epoch 180 | train_fvu 0.3941 | aux 0.0000 | val_fvu 0.4578 | n_dead 0 | sec 14.6000
+  seed 2 | epoch 160 | train_fvu 0.3286 | aux 0.0000 | val_fvu 0.3857 | n_dead 0 | sec 13.2000
+  seed 1 | epoch 170 | train_fvu 0.3375 | aux 0.0000 | val_fvu 0.4360 | n_dead 0 | sec 23.0000
+  seed 2 | epoch 150 | train_fvu 0.2623 | aux 0.0000 | val_fvu 0.3133 | n_dead 0 | sec 12.4000
+  seed 2 | epoch 190 | train_fvu 0.3937 | aux 0.0000 | val_fvu 0.4582 | n_dead 0 | sec 15.4000
+  seed 0 | epoch 210 | train_fvu 0.1729 | aux 0.0000 | val_fvu 0.3324 | n_dead 0 | sec 61.6000
+  seed 1 | epoch 30 | train_fvu 0.3092 | aux 0.0000 | val_fvu 0.3690 | n_dead 0 | sec 4.9000
+  seed 2 | epoch 170 | train_fvu 0.3276 | aux 0.0000 | val_fvu 0.3856 | n_dead 0 | sec 14.0000
+  seed 1 | epoch 170 | train_fvu 0.2796 | aux 0.0000 | val_fvu 0.3791 | n_dead 0 | sec 23.1000
+  seed 2 | epoch 160 | train_fvu 0.2613 | aux 0.0000 | val_fvu 0.3127 | n_dead 0 | sec 13.2000
+  seed 2 | epoch 200 | train_fvu 0.3934 | aux 0.0000 | val_fvu 0.4581 | n_dead 0 | sec 16.2000
+  seed 1 | epoch 180 | train_fvu 0.3362 | aux 0.0000 | val_fvu 0.4359 | n_dead 0 | sec 24.3000
+  seed 2 | epoch 180 | train_fvu 0.3271 | aux 0.0000 | val_fvu 0.3854 | n_dead 0 | sec 14.8000
+  seed 0 | epoch 290 | train_fvu 0.2685 | aux 0.0000 | val_fvu 0.4213 | n_dead 0 | sec 67.1000
+  seed 0 | epoch 230 | train_fvu 0.2195 | aux 0.0000 | val_fvu 0.3786 | n_dead 0 | sec 63.7000
+  seed 2 | epoch 170 | train_fvu 0.2601 | aux 0.0000 | val_fvu 0.3121 | n_dead 0 | sec 14.0000
+  seed 2 | epoch 210 | train_fvu 0.3924 | aux 0.0000 | val_fvu 0.4584 | n_dead 0 | sec 17.0000
+  seed 1 | epoch 180 | train_fvu 0.2785 | aux 0.0000 | val_fvu 0.3792 | n_dead 0 | sec 24.4000
+  seed 1 | epoch 40 | train_fvu 0.2848 | aux 0.0000 | val_fvu 0.3510 | n_dead 0 | sec 6.5000
+  seed 2 | epoch 190 | train_fvu 0.3267 | aux 0.0000 | val_fvu 0.3853 | n_dead 0 | sec 15.6000
+  seed 2 | epoch 180 | train_fvu 0.2595 | aux 0.0000 | val_fvu 0.3118 | n_dead 0 | sec 14.8000
+  seed 2 | epoch 220 | train_fvu 0.3922 | aux 0.0000 | val_fvu 0.4584 | n_dead 0 | sec 17.8000  seed 1 | epoch 190 | train_fvu 0.3355 | aux 0.0000 | val_fvu 0.4360 | n_dead 0 | sec 25.7000
+
+  seed 2 | epoch 200 | train_fvu 0.3262 | aux 0.0000 | val_fvu 0.3852 | n_dead 0 | sec 16.4000
+  seed 0 | epoch 220 | train_fvu 0.1721 | aux 0.0000 | val_fvu 0.3329 | n_dead 0 | sec 64.4000
+  seed 2 | epoch 190 | train_fvu 0.2590 | aux 0.0000 | val_fvu 0.3115 | n_dead 0 | sec 15.6000
+  seed 2 | epoch 230 | train_fvu 0.3919 | aux 0.0000 | val_fvu 0.4585 | n_dead 0 | sec 18.6000  seed 1 | epoch 190 | train_fvu 0.2776 | aux 0.0000 | val_fvu 0.3793 | n_dead 0 | sec 25.8000
+
+  seed 1 | epoch 50 | train_fvu 0.2693 | aux 0.0000 | val_fvu 0.3403 | n_dead 0 | sec 8.0000
+  seed 0 | epoch 299 | train_fvu 0.2684 | aux 0.0000 | val_fvu 0.4214 | n_dead 0 | sec 69.2000
+  seed 2 | epoch 210 | train_fvu 0.3255 | aux 0.0000 | val_fvu 0.3850 | n_dead 0 | sec 17.2000
+  seed 1 | epoch 200 | train_fvu 0.3348 | aux 0.0000 | val_fvu 0.4364 | n_dead 0 | sec 27.0000
+  seed 2 | epoch 200 | train_fvu 0.2584 | aux 0.0000 | val_fvu 0.3112 | n_dead 0 | sec 16.4000
+  seed 2 | epoch 240 | train_fvu 0.3916 | aux 0.0000 | val_fvu 0.4587 | n_dead 0 | sec 19.4000
+  seed 0 | epoch 240 | train_fvu 0.2188 | aux 0.0000 | val_fvu 0.3789 | n_dead 0 | sec 66.5000
+  seed 2 | epoch 220 | train_fvu 0.3252 | aux 0.0000 | val_fvu 0.3849 | n_dead 0 | sec 18.1000  seed 1 | epoch 200 | train_fvu 0.2769 | aux 0.0000 | val_fvu 0.3796 | n_dead 0 | sec 27.1000
+
+  seed 2 | epoch 210 | train_fvu 0.2576 | aux 0.0000 | val_fvu 0.3110 | n_dead 0 | sec 17.2000
+  seed 2 | epoch 250 | train_fvu 0.3912 | aux 0.0000 | val_fvu 0.4588 | n_dead 0 | sec 20.2000
+  seed 1 | epoch 60 | train_fvu 0.2589 | aux 0.0000 | val_fvu 0.3331 | n_dead 0 | sec 9.6000
+  seed 1 | epoch 210 | train_fvu 0.3345 | aux 0.0000 | val_fvu 0.4364 | n_dead 0 | sec 28.4000
+  seed 2 | epoch 230 | train_fvu 0.3249 | aux 0.0000 | val_fvu 0.3850 | n_dead 0 | sec 18.9000  seed 2 | epoch 220 | train_fvu 0.2573 | aux 0.0000 | val_fvu 0.3109 | n_dead 0 | sec 18.0000
+
+  seed 2 | epoch 260 | train_fvu 0.3913 | aux 0.0000 | val_fvu 0.4589 | n_dead 0 | sec 21.0000
+  seed 0 | epoch 230 | train_fvu 0.1716 | aux 0.0000 | val_fvu 0.3334 | n_dead 0 | sec 67.3000
+  seed 1 | epoch 210 | train_fvu 0.2765 | aux 0.0000 | val_fvu 0.3799 | n_dead 0 | sec 28.5000
+  seed 2 | epoch 240 | train_fvu 0.3245 | aux 0.0000 | val_fvu 0.3850 | n_dead 0 | sec 19.7000
+  seed 2 | epoch 230 | train_fvu 0.2570 | aux 0.0000 | val_fvu 0.3107 | n_dead 0 | sec 18.8000
+  seed 2 | epoch 270 | train_fvu 0.3909 | aux 0.0000 | val_fvu 0.4590 | n_dead 0 | sec 21.8000
+  seed 1 | epoch 220 | train_fvu 0.3338 | aux 0.0000 | val_fvu 0.4365 | n_dead 0 | sec 29.7000
+  seed 1 | epoch 70 | train_fvu 0.2509 | aux 0.0000 | val_fvu 0.3284 | n_dead 0 | sec 11.2000
+  seed 1 | epoch 0 | train_fvu 0.7952 | aux 0.0000 | val_fvu 0.7937 | n_dead 0 | sec 0.3000
+  seed 2 | epoch 250 | train_fvu 0.3242 | aux 0.0000 | val_fvu 0.3850 | n_dead 0 | sec 20.5000
+  seed 0 | epoch 250 | train_fvu 0.2184 | aux 0.0000 | val_fvu 0.3792 | n_dead 0 | sec 69.2000
+  seed 2 | epoch 240 | train_fvu 0.2567 | aux 0.0000 | val_fvu 0.3107 | n_dead 0 | sec 19.7000
+  seed 2 | epoch 280 | train_fvu 0.3911 | aux 0.0000 | val_fvu 0.4591 | n_dead 0 | sec 22.6000  seed 1 | epoch 220 | train_fvu 0.2759 | aux 0.0000 | val_fvu 0.3799 | n_dead 0 | sec 29.8000
+
+  seed 2 | epoch 260 | train_fvu 0.3242 | aux 0.0000 | val_fvu 0.3850 | n_dead 0 | sec 21.3000  seed 1 | epoch 230 | train_fvu 0.3333 | aux 0.0000 | val_fvu 0.4365 | n_dead 0 | sec 31.1000
+
+  seed 2 | epoch 250 | train_fvu 0.2563 | aux 0.0000 | val_fvu 0.3106 | n_dead 0 | sec 20.5000
+  seed 2 | epoch 290 | train_fvu 0.3908 | aux 0.0000 | val_fvu 0.4592 | n_dead 0 | sec 23.5000
+  seed 1 | epoch 80 | train_fvu 0.2448 | aux 0.0000 | val_fvu 0.3249 | n_dead 0 | sec 12.8000
+  seed 2 | epoch 270 | train_fvu 0.3237 | aux 0.0000 | val_fvu 0.3851 | n_dead 0 | sec 22.1000
+  seed 1 | epoch 230 | train_fvu 0.2754 | aux 0.0000 | val_fvu 0.3801 | n_dead 0 | sec 31.1000
+  seed 0 | epoch 240 | train_fvu 0.1710 | aux 0.0000 | val_fvu 0.3337 | n_dead 0 | sec 70.1000
+  seed 2 | epoch 260 | train_fvu 0.2563 | aux 0.0000 | val_fvu 0.3106 | n_dead 0 | sec 21.3000
+  seed 2 | epoch 299 | train_fvu 0.3908 | aux 0.0000 | val_fvu 0.4592 | n_dead 0 | sec 24.2000
+  seed 1 | epoch 10 | train_fvu 0.6107 | aux 0.0000 | val_fvu 0.6417 | n_dead 0 | sec 2.6000
+  seed 1 | epoch 240 | train_fvu 0.3327 | aux 0.0000 | val_fvu 0.4366 | n_dead 0 | sec 32.4000
+  seed 2 | epoch 280 | train_fvu 0.3239 | aux 0.0000 | val_fvu 0.3851 | n_dead 0 | sec 23.0000
+  seed 2 | epoch 270 | train_fvu 0.2559 | aux 0.0000 | val_fvu 0.3106 | n_dead 0 | sec 22.1000
+  seed 1 | epoch 90 | train_fvu 0.2405 | aux 0.0000 | val_fvu 0.3222 | n_dead 0 | sec 14.4000
+  seed 0 | epoch 260 | train_fvu 0.2180 | aux 0.0000 | val_fvu 0.3795 | n_dead 0 | sec 72.0000
+  seed 1 | epoch 240 | train_fvu 0.2747 | aux 0.0000 | val_fvu 0.3802 | n_dead 0 | sec 32.5000
+  seed 2 | epoch 290 | train_fvu 0.3237 | aux 0.0000 | val_fvu 0.3850 | n_dead 0 | sec 23.8000
+  seed 2 | epoch 280 | train_fvu 0.2559 | aux 0.0000 | val_fvu 0.3105 | n_dead 0 | sec 22.9000
+  seed 1 | epoch 250 | train_fvu 0.3327 | aux 0.0000 | val_fvu 0.4367 | n_dead 0 | sec 33.7000
+  seed 2 | epoch 299 | train_fvu 0.3236 | aux 0.0000 | val_fvu 0.3850 | n_dead 0 | sec 24.5000
+  seed 2 | epoch 290 | train_fvu 0.2558 | aux 0.0000 | val_fvu 0.3105 | n_dead 0 | sec 23.7000
+  seed 1 | epoch 250 | train_fvu 0.2747 | aux 0.0000 | val_fvu 0.3804 | n_dead 0 | sec 33.9000
+  seed 1 | epoch 100 | train_fvu 0.2367 | aux 0.0000 | val_fvu 0.3206 | n_dead 0 | sec 15.9000
+  seed 1 | epoch 20 | train_fvu 0.4448 | aux 0.0000 | val_fvu 0.5243 | n_dead 0 | sec 4.9000
+  seed 0 | epoch 250 | train_fvu 0.1705 | aux 0.0000 | val_fvu 0.3341 | n_dead 0 | sec 72.9000
+  seed 1 | epoch 260 | train_fvu 0.3323 | aux 0.0000 | val_fvu 0.4369 | n_dead 0 | sec 35.1000
+  seed 2 | epoch 299 | train_fvu 0.2557 | aux 0.0000 | val_fvu 0.3105 | n_dead 0 | sec 24.5000
+
+===== en (42269 words) =====
+m=1024 k=8 seed 0: val FVU 0.458 | val cos 0.736 | dead 0 | dense(>10%) 0
+m=1024 k=8 seed 1: val FVU 0.459 | val cos 0.735 | dead 0 | dense(>10%) 0
+m=1024 k=8 seed 2: val FVU 0.459 | val cos 0.735 | dead 0 | dense(>10%) 0
+stability seeds [0, 1]: mean_best_cos 0.718, frac_above_0.8 0.362
+stability seeds [0, 2]: mean_best_cos 0.713, frac_above_0.8 0.333
+stability seeds [1, 2]: mean_best_cos 0.713, frac_above_0.8 0.354
+  seed 0 | epoch 270 | train_fvu 0.2176 | aux 0.0000 | val_fvu 0.3798 | n_dead 0 | sec 74.8000
+  seed 1 | epoch 260 | train_fvu 0.2743 | aux 0.0000 | val_fvu 0.3805 | n_dead 0 | sec 35.2000
+  seed 1 | epoch 110 | train_fvu 0.2338 | aux 0.0000 | val_fvu 0.3190 | n_dead 0 | sec 17.5000
+  seed 1 | epoch 270 | train_fvu 0.3321 | aux 0.0000 | val_fvu 0.4370 | n_dead 0 | sec 36.4000
+  seed 1 | epoch 30 | train_fvu 0.3834 | aux 0.0000 | val_fvu 0.4844 | n_dead 0 | sec 7.2000
+
+===== en (42269 words) =====
+m=1024 k=16 seed 0: val FVU 0.384 | val cos 0.785 | dead 0 | dense(>10%) 2
+m=1024 k=16 seed 1: val FVU 0.386 | val cos 0.784 | dead 0 | dense(>10%) 1
+m=1024 k=16 seed 2: val FVU 0.385 | val cos 0.784 | dead 0 | dense(>10%) 2
+stability seeds [0, 1]: mean_best_cos 0.606, frac_above_0.8 0.182
+stability seeds [0, 2]: mean_best_cos 0.603, frac_above_0.8 0.177
+stability seeds [1, 2]: mean_best_cos 0.607, frac_above_0.8 0.188
+  seed 1 | epoch 270 | train_fvu 0.2741 | aux 0.0000 | val_fvu 0.3806 | n_dead 0 | sec 36.6000
+  seed 0 | epoch 260 | train_fvu 0.1701 | aux 0.0000 | val_fvu 0.3344 | n_dead 0 | sec 75.7000
+  seed 1 | epoch 280 | train_fvu 0.3320 | aux 0.0000 | val_fvu 0.4371 | n_dead 0 | sec 37.8000
+  seed 1 | epoch 120 | train_fvu 0.2312 | aux 0.0000 | val_fvu 0.3183 | n_dead 0 | sec 19.1000
+  seed 0 | epoch 280 | train_fvu 0.2174 | aux 0.0000 | val_fvu 0.3799 | n_dead 0 | sec 77.5000
+  seed 1 | epoch 280 | train_fvu 0.2739 | aux 0.0000 | val_fvu 0.3808 | n_dead 0 | sec 37.9000
+  seed 1 | epoch 290 | train_fvu 0.3319 | aux 0.0000 | val_fvu 0.4372 | n_dead 0 | sec 39.1000
+  seed 1 | epoch 40 | train_fvu 0.3514 | aux 0.0000 | val_fvu 0.4639 | n_dead 0 | sec 9.5000
+  seed 1 | epoch 130 | train_fvu 0.2292 | aux 0.0000 | val_fvu 0.3179 | n_dead 0 | sec 20.8000
+  seed 1 | epoch 290 | train_fvu 0.2737 | aux 0.0000 | val_fvu 0.3808 | n_dead 0 | sec 39.3000
+  seed 0 | epoch 270 | train_fvu 0.1697 | aux 0.0000 | val_fvu 0.3347 | n_dead 0 | sec 78.4000
+  seed 1 | epoch 299 | train_fvu 0.3316 | aux 0.0000 | val_fvu 0.4372 | n_dead 0 | sec 40.3000
+  seed 1 | epoch 140 | train_fvu 0.2274 | aux 0.0000 | val_fvu 0.3176 | n_dead 0 | sec 22.4000
+  seed 1 | epoch 299 | train_fvu 0.2736 | aux 0.0000 | val_fvu 0.3810 | n_dead 0 | sec 40.5000
+
+===== en (42269 words) =====
+m=1024 k=32 seed 0: val FVU 0.311 | val cos 0.830 | dead 0 | dense(>10%) 8
+m=1024 k=32 seed 1: val FVU 0.311 | val cos 0.831 | dead 0 | dense(>10%) 8
+m=1024 k=32 seed 2: val FVU 0.310 | val cos 0.831 | dead 0 | dense(>10%) 7
+stability seeds [0, 1]: mean_best_cos 0.481, frac_above_0.8 0.090
+stability seeds [0, 2]: mean_best_cos 0.480, frac_above_0.8 0.074
+stability seeds [1, 2]: mean_best_cos 0.482, frac_above_0.8 0.089
+  seed 0 | epoch 290 | train_fvu 0.2171 | aux 0.0000 | val_fvu 0.3801 | n_dead 0 | sec 80.3000
+  seed 1 | epoch 50 | train_fvu 0.3316 | aux 0.0000 | val_fvu 0.4516 | n_dead 0 | sec 11.8000
+  seed 2 | epoch 0 | train_fvu 0.8138 | aux 0.0000 | val_fvu 0.8121 | n_dead 0 | sec 0.2000
+  seed 1 | epoch 150 | train_fvu 0.2259 | aux 0.0000 | val_fvu 0.3173 | n_dead 0 | sec 24.0000
+  seed 0 | epoch 280 | train_fvu 0.1696 | aux 0.0000 | val_fvu 0.3350 | n_dead 0 | sec 81.2000
+  seed 2 | epoch 0 | train_fvu 0.7472 | aux 0.0000 | val_fvu 0.7430 | n_dead 0 | sec 0.2000
+  seed 0 | epoch 299 | train_fvu 0.2171 | aux 0.0000 | val_fvu 0.3803 | n_dead 0 | sec 82.8000
+  seed 1 | epoch 60 | train_fvu 0.3189 | aux 0.0000 | val_fvu 0.4426 | n_dead 0 | sec 14.1000
+  seed 2 | epoch 10 | train_fvu 0.6326 | aux 0.0000 | val_fvu 0.6494 | n_dead 0 | sec 1.5000
+  seed 1 | epoch 160 | train_fvu 0.2247 | aux 0.0000 | val_fvu 0.3173 | n_dead 0 | sec 25.6000
+  seed 2 | epoch 10 | train_fvu 0.5497 | aux 0.0000 | val_fvu 0.5701 | n_dead 0 | sec 1.6000
+  seed 2 | epoch 20 | train_fvu 0.4781 | aux 0.0000 | val_fvu 0.5287 | n_dead 0 | sec 2.9000
+  seed 0 | epoch 290 | train_fvu 0.1693 | aux 0.0000 | val_fvu 0.3352 | n_dead 0 | sec 84.0000
+  seed 1 | epoch 170 | train_fvu 0.2236 | aux 0.0000 | val_fvu 0.3175 | n_dead 0 | sec 27.3000
+  seed 1 | epoch 70 | train_fvu 0.3093 | aux 0.0000 | val_fvu 0.4368 | n_dead 0 | sec 16.4000
+  seed 2 | epoch 20 | train_fvu 0.4174 | aux 0.0000 | val_fvu 0.4700 | n_dead 0 | sec 2.9000
+  seed 2 | epoch 30 | train_fvu 0.4247 | aux 0.0000 | val_fvu 0.4900 | n_dead 0 | sec 4.2000
+  seed 1 | epoch 180 | train_fvu 0.2225 | aux 0.0000 | val_fvu 0.3174 | n_dead 0 | sec 28.9000
+  seed 2 | epoch 30 | train_fvu 0.3665 | aux 0.0000 | val_fvu 0.4315 | n_dead 0 | sec 4.2000
+  seed 2 | epoch 40 | train_fvu 0.3975 | aux 0.0000 | val_fvu 0.4705 | n_dead 0 | sec 5.6000
+  seed 0 | epoch 299 | train_fvu 0.1692 | aux 0.0000 | val_fvu 0.3354 | n_dead 0 | sec 86.5000
+  seed 1 | epoch 80 | train_fvu 0.3018 | aux 0.0000 | val_fvu 0.4319 | n_dead 0 | sec 18.7000
+  seed 2 | epoch 40 | train_fvu 0.3404 | aux 0.0000 | val_fvu 0.4115 | n_dead 0 | sec 5.6000
+  seed 1 | epoch 190 | train_fvu 0.2218 | aux 0.0000 | val_fvu 0.3178 | n_dead 0 | sec 30.5000  seed 2 | epoch 50 | train_fvu 0.3815 | aux 0.0000 | val_fvu 0.4590 | n_dead 0 | sec 6.9000
+
+  seed 2 | epoch 50 | train_fvu 0.3242 | aux 0.0000 | val_fvu 0.3993 | n_dead 0 | sec 6.9000
+  seed 2 | epoch 60 | train_fvu 0.3707 | aux 0.0000 | val_fvu 0.4519 | n_dead 0 | sec 8.2000
+  seed 1 | epoch 90 | train_fvu 0.2964 | aux 0.0000 | val_fvu 0.4289 | n_dead 0 | sec 21.0000
+  seed 1 | epoch 200 | train_fvu 0.2210 | aux 0.0000 | val_fvu 0.3178 | n_dead 0 | sec 32.2000
+  seed 2 | epoch 60 | train_fvu 0.3133 | aux 0.0000 | val_fvu 0.3924 | n_dead 0 | sec 8.3000
+  seed 2 | epoch 70 | train_fvu 0.3633 | aux 0.0000 | val_fvu 0.4467 | n_dead 0 | sec 9.6000
+  seed 1 | epoch 210 | train_fvu 0.2204 | aux 0.0000 | val_fvu 0.3179 | n_dead 0 | sec 33.8000
+  seed 1 | epoch 0 | train_fvu 0.7352 | aux 0.0000 | val_fvu 0.7306 | n_dead 0 | sec 0.3000
+  seed 2 | epoch 70 | train_fvu 0.3054 | aux 0.0000 | val_fvu 0.3874 | n_dead 0 | sec 9.6000
+  seed 1 | epoch 100 | train_fvu 0.2920 | aux 0.0000 | val_fvu 0.4263 | n_dead 0 | sec 23.3000
+  seed 2 | epoch 80 | train_fvu 0.3574 | aux 0.0000 | val_fvu 0.4432 | n_dead 0 | sec 10.9000
+  seed 1 | epoch 220 | train_fvu 0.2199 | aux 0.0000 | val_fvu 0.3180 | n_dead 0 | sec 35.5000
+  seed 2 | epoch 80 | train_fvu 0.2996 | aux 0.0000 | val_fvu 0.3845 | n_dead 0 | sec 11.0000
+  seed 2 | epoch 90 | train_fvu 0.3531 | aux 0.0000 | val_fvu 0.4408 | n_dead 0 | sec 12.3000
+  seed 1 | epoch 10 | train_fvu 0.5254 | aux 0.0000 | val_fvu 0.5607 | n_dead 0 | sec 3.0000
+  seed 1 | epoch 110 | train_fvu 0.2884 | aux 0.0000 | val_fvu 0.4243 | n_dead 0 | sec 25.6000
+  seed 2 | epoch 90 | train_fvu 0.2952 | aux 0.0000 | val_fvu 0.3821 | n_dead 0 | sec 12.3000
+  seed 1 | epoch 0 | train_fvu 0.8180 | aux 0.0000 | val_fvu 0.8034 | n_dead 0 | sec 0.3000
+  seed 1 | epoch 230 | train_fvu 0.2195 | aux 0.0000 | val_fvu 0.3181 | n_dead 0 | sec 37.1000
+  seed 2 | epoch 100 | train_fvu 0.3498 | aux 0.0000 | val_fvu 0.4392 | n_dead 0 | sec 13.6000
+  seed 2 | epoch 100 | train_fvu 0.2917 | aux 0.0000 | val_fvu 0.3806 | n_dead 0 | sec 13.6000
+  seed 2 | epoch 110 | train_fvu 0.3472 | aux 0.0000 | val_fvu 0.4382 | n_dead 0 | sec 15.0000
+  seed 1 | epoch 240 | train_fvu 0.2188 | aux 0.0000 | val_fvu 0.3182 | n_dead 0 | sec 38.8000
+  seed 1 | epoch 120 | train_fvu 0.2851 | aux 0.0000 | val_fvu 0.4229 | n_dead 0 | sec 27.9000
+  seed 1 | epoch 20 | train_fvu 0.3847 | aux 0.0000 | val_fvu 0.4677 | n_dead 0 | sec 5.7000
+  seed 2 | epoch 110 | train_fvu 0.2887 | aux 0.0000 | val_fvu 0.3795 | n_dead 0 | sec 15.0000
+  seed 1 | epoch 10 | train_fvu 0.4336 | aux 0.0000 | val_fvu 0.4621 | n_dead 0 | sec 3.1000
+  seed 2 | epoch 120 | train_fvu 0.3448 | aux 0.0000 | val_fvu 0.4371 | n_dead 0 | sec 16.3000
+  seed 1 | epoch 250 | train_fvu 0.2186 | aux 0.0000 | val_fvu 0.3183 | n_dead 0 | sec 40.5000
+  seed 2 | epoch 120 | train_fvu 0.2862 | aux 0.0000 | val_fvu 0.3786 | n_dead 0 | sec 16.3000
+  seed 1 | epoch 130 | train_fvu 0.2828 | aux 0.0000 | val_fvu 0.4216 | n_dead 0 | sec 30.2000
+  seed 2 | epoch 130 | train_fvu 0.3428 | aux 0.0000 | val_fvu 0.4365 | n_dead 0 | sec 17.6000
+  seed 1 | epoch 30 | train_fvu 0.3296 | aux 0.0000 | val_fvu 0.4316 | n_dead 0 | sec 8.4000
+  seed 1 | epoch 260 | train_fvu 0.2183 | aux 0.0000 | val_fvu 0.3185 | n_dead 0 | sec 42.1000
+  seed 2 | epoch 130 | train_fvu 0.2842 | aux 0.0000 | val_fvu 0.3782 | n_dead 0 | sec 17.7000
+  seed 1 | epoch 20 | train_fvu 0.3220 | aux 0.0000 | val_fvu 0.3952 | n_dead 0 | sec 5.8000
+  seed 2 | epoch 140 | train_fvu 0.3415 | aux 0.0000 | val_fvu 0.4359 | n_dead 0 | sec 19.0000
+  seed 1 | epoch 140 | train_fvu 0.2803 | aux 0.0000 | val_fvu 0.4205 | n_dead 0 | sec 32.5000
+  seed 1 | epoch 270 | train_fvu 0.2181 | aux 0.0000 | val_fvu 0.3186 | n_dead 0 | sec 43.8000
+  seed 2 | epoch 140 | train_fvu 0.2827 | aux 0.0000 | val_fvu 0.3780 | n_dead 0 | sec 19.0000
+  seed 2 | epoch 150 | train_fvu 0.3399 | aux 0.0000 | val_fvu 0.4357 | n_dead 0 | sec 20.3000
+  seed 1 | epoch 40 | train_fvu 0.3000 | aux 0.0000 | val_fvu 0.4123 | n_dead 0 | sec 11.2000
+  seed 2 | epoch 150 | train_fvu 0.2811 | aux 0.0000 | val_fvu 0.3780 | n_dead 0 | sec 20.4000
+  seed 1 | epoch 30 | train_fvu 0.2751 | aux 0.0000 | val_fvu 0.3687 | n_dead 0 | sec 8.6000
+  seed 1 | epoch 280 | train_fvu 0.2179 | aux 0.0000 | val_fvu 0.3186 | n_dead 0 | sec 45.4000
+  seed 2 | epoch 160 | train_fvu 0.3385 | aux 0.0000 | val_fvu 0.4352 | n_dead 0 | sec 21.7000
+  seed 1 | epoch 150 | train_fvu 0.2787 | aux 0.0000 | val_fvu 0.4200 | n_dead 0 | sec 34.8000
+  seed 2 | epoch 160 | train_fvu 0.2798 | aux 0.0000 | val_fvu 0.3780 | n_dead 0 | sec 21.7000
+  seed 2 | epoch 170 | train_fvu 0.3373 | aux 0.0000 | val_fvu 0.4351 | n_dead 0 | sec 23.0000
+  seed 1 | epoch 290 | train_fvu 0.2177 | aux 0.0000 | val_fvu 0.3186 | n_dead 0 | sec 47.1000
+  seed 1 | epoch 50 | train_fvu 0.2813 | aux 0.0000 | val_fvu 0.4004 | n_dead 0 | sec 13.9000
+  seed 2 | epoch 170 | train_fvu 0.2786 | aux 0.0000 | val_fvu 0.3779 | n_dead 0 | sec 23.1000
+  seed 1 | epoch 40 | train_fvu 0.2488 | aux 0.0000 | val_fvu 0.3541 | n_dead 0 | sec 11.3000
+  seed 2 | epoch 180 | train_fvu 0.3367 | aux 0.0000 | val_fvu 0.4351 | n_dead 0 | sec 24.4000
+  seed 1 | epoch 160 | train_fvu 0.2772 | aux 0.0000 | val_fvu 0.4194 | n_dead 0 | sec 37.1000
+  seed 1 | epoch 299 | train_fvu 0.2176 | aux 0.0000 | val_fvu 0.3187 | n_dead 0 | sec 48.5000
+  seed 2 | epoch 180 | train_fvu 0.2778 | aux 0.0000 | val_fvu 0.3781 | n_dead 0 | sec 24.4000
+  seed 2 | epoch 190 | train_fvu 0.3359 | aux 0.0000 | val_fvu 0.4353 | n_dead 0 | sec 25.7000
+  seed 1 | epoch 60 | train_fvu 0.2686 | aux 0.0000 | val_fvu 0.3925 | n_dead 0 | sec 16.6000
+  seed 2 | epoch 190 | train_fvu 0.2771 | aux 0.0000 | val_fvu 0.3784 | n_dead 0 | sec 25.8000
+  seed 1 | epoch 170 | train_fvu 0.2759 | aux 0.0000 | val_fvu 0.4192 | n_dead 0 | sec 39.5000
+  seed 2 | epoch 200 | train_fvu 0.3354 | aux 0.0000 | val_fvu 0.4353 | n_dead 0 | sec 27.1000
+  seed 1 | epoch 50 | train_fvu 0.2317 | aux 0.0000 | val_fvu 0.3444 | n_dead 0 | sec 14.2000
+  seed 2 | epoch 200 | train_fvu 0.2764 | aux 0.0000 | val_fvu 0.3787 | n_dead 0 | sec 27.1000
+  seed 2 | epoch 210 | train_fvu 0.3344 | aux 0.0000 | val_fvu 0.4355 | n_dead 0 | sec 28.4000
+  seed 1 | epoch 70 | train_fvu 0.2590 | aux 0.0000 | val_fvu 0.3874 | n_dead 0 | sec 19.4000
+  seed 1 | epoch 180 | train_fvu 0.2746 | aux 0.0000 | val_fvu 0.4189 | n_dead 0 | sec 41.9000
+  seed 2 | epoch 210 | train_fvu 0.2755 | aux 0.0000 | val_fvu 0.3789 | n_dead 0 | sec 28.5000
+  seed 2 | epoch 220 | train_fvu 0.3339 | aux 0.0000 | val_fvu 0.4356 | n_dead 0 | sec 29.7000
+  seed 1 | epoch 60 | train_fvu 0.2199 | aux 0.0000 | val_fvu 0.3378 | n_dead 0 | sec 17.0000
+  seed 2 | epoch 0 | train_fvu 0.7615 | aux 0.0000 | val_fvu 0.7496 | n_dead 0 | sec 0.2000
+  seed 2 | epoch 220 | train_fvu 0.2750 | aux 0.0000 | val_fvu 0.3791 | n_dead 0 | sec 29.8000
+  seed 2 | epoch 230 | train_fvu 0.3334 | aux 0.0000 | val_fvu 0.4357 | n_dead 0 | sec 31.1000
+  seed 2 | epoch 10 | train_fvu 0.4570 | aux 0.0000 | val_fvu 0.4749 | n_dead 0 | sec 1.8000
+  seed 1 | epoch 190 | train_fvu 0.2736 | aux 0.0000 | val_fvu 0.4187 | n_dead 0 | sec 44.5000
+  seed 1 | epoch 80 | train_fvu 0.2517 | aux 0.0000 | val_fvu 0.3842 | n_dead 0 | sec 22.2000
+  seed 2 | epoch 230 | train_fvu 0.2745 | aux 0.0000 | val_fvu 0.3792 | n_dead 0 | sec 31.2000
+  seed 2 | epoch 240 | train_fvu 0.3331 | aux 0.0000 | val_fvu 0.4360 | n_dead 0 | sec 32.4000
+  seed 2 | epoch 20 | train_fvu 0.3529 | aux 0.0000 | val_fvu 0.4012 | n_dead 0 | sec 3.4000
+  seed 2 | epoch 240 | train_fvu 0.2741 | aux 0.0000 | val_fvu 0.3793 | n_dead 0 | sec 32.5000
+  seed 1 | epoch 70 | train_fvu 0.2108 | aux 0.0000 | val_fvu 0.3336 | n_dead 0 | sec 20.7000
+  seed 2 | epoch 250 | train_fvu 0.3324 | aux 0.0000 | val_fvu 0.4360 | n_dead 0 | sec 33.8000
+  seed 1 | epoch 200 | train_fvu 0.2727 | aux 0.0000 | val_fvu 0.4189 | n_dead 0 | sec 46.9000
+  seed 1 | epoch 90 | train_fvu 0.2465 | aux 0.0000 | val_fvu 0.3818 | n_dead 0 | sec 25.0000
+  seed 2 | epoch 250 | train_fvu 0.2736 | aux 0.0000 | val_fvu 0.3794 | n_dead 0 | sec 33.9000
+  seed 2 | epoch 30 | train_fvu 0.3088 | aux 0.0000 | val_fvu 0.3685 | n_dead 0 | sec 5.1000  seed 2 | epoch 260 | train_fvu 0.3326 | aux 0.0000 | val_fvu 0.4363 | n_dead 0 | sec 35.1000
+
+  seed 2 | epoch 260 | train_fvu 0.2735 | aux 0.0000 | val_fvu 0.3796 | n_dead 0 | sec 35.3000
+  seed 2 | epoch 270 | train_fvu 0.3320 | aux 0.0000 | val_fvu 0.4364 | n_dead 0 | sec 36.5000
+  seed 2 | epoch 40 | train_fvu 0.2843 | aux 0.0000 | val_fvu 0.3500 | n_dead 0 | sec 6.7000
+  seed 1 | epoch 210 | train_fvu 0.2720 | aux 0.0000 | val_fvu 0.4188 | n_dead 0 | sec 49.2000
+  seed 2 | epoch 270 | train_fvu 0.2732 | aux 0.0000 | val_fvu 0.3797 | n_dead 0 | sec 36.7000
+  seed 1 | epoch 100 | train_fvu 0.2419 | aux 0.0000 | val_fvu 0.3800 | n_dead 0 | sec 27.8000
+  seed 2 | epoch 280 | train_fvu 0.3321 | aux 0.0000 | val_fvu 0.4364 | n_dead 0 | sec 37.8000
+  seed 1 | epoch 80 | train_fvu 0.2037 | aux 0.0000 | val_fvu 0.3309 | n_dead 0 | sec 25.1000
+  seed 2 | epoch 50 | train_fvu 0.2687 | aux 0.0000 | val_fvu 0.3383 | n_dead 0 | sec 8.3000
+  seed 1 | epoch 220 | train_fvu 0.2712 | aux 0.0000 | val_fvu 0.4191 | n_dead 0 | sec 51.6000
+  seed 2 | epoch 280 | train_fvu 0.2731 | aux 0.0000 | val_fvu 0.3798 | n_dead 0 | sec 38.1000
+  seed 2 | epoch 290 | train_fvu 0.3319 | aux 0.0000 | val_fvu 0.4364 | n_dead 0 | sec 39.2000
+  seed 2 | epoch 60 | train_fvu 0.2581 | aux 0.0000 | val_fvu 0.3309 | n_dead 0 | sec 9.9000
+  seed 2 | epoch 299 | train_fvu 0.3319 | aux 0.0000 | val_fvu 0.4366 | n_dead 0 | sec 40.4000  seed 2 | epoch 290 | train_fvu 0.2729 | aux 0.0000 | val_fvu 0.3799 | n_dead 0 | sec 39.4000
+  seed 1 | epoch 110 | train_fvu 0.2384 | aux 0.0000 | val_fvu 0.3790 | n_dead 0 | sec 30.6000
+
+  seed 1 | epoch 230 | train_fvu 0.2708 | aux 0.0000 | val_fvu 0.4192 | n_dead 0 | sec 53.9000
+  seed 2 | epoch 70 | train_fvu 0.2504 | aux 0.0000 | val_fvu 0.3261 | n_dead 0 | sec 11.5000  seed 1 | epoch 90 | train_fvu 0.1985 | aux 0.0000 | val_fvu 0.3293 | n_dead 0 | sec 28.6000
+  seed 2 | epoch 299 | train_fvu 0.2729 | aux 0.0000 | val_fvu 0.3799 | n_dead 0 | sec 40.7000
+
+  seed 2 | epoch 80 | train_fvu 0.2445 | aux 0.0000 | val_fvu 0.3228 | n_dead 0 | sec 13.1000
+  seed 1 | epoch 120 | train_fvu 0.2352 | aux 0.0000 | val_fvu 0.3784 | n_dead 0 | sec 33.4000
+  seed 1 | epoch 240 | train_fvu 0.2701 | aux 0.0000 | val_fvu 0.4193 | n_dead 0 | sec 56.2000
+
+===== en (42269 words) =====
+m=2048 k=8 seed 0: val FVU 0.439 | val cos 0.749 | dead 0 | dense(>10%) 0
+m=2048 k=8 seed 1: val FVU 0.437 | val cos 0.750 | dead 0 | dense(>10%) 0
+m=2048 k=8 seed 2: val FVU 0.437 | val cos 0.751 | dead 0 | dense(>10%) 0
+stability seeds [0, 1]: mean_best_cos 0.661, frac_above_0.8 0.246
+stability seeds [0, 2]: mean_best_cos 0.659, frac_above_0.8 0.253
+stability seeds [1, 2]: mean_best_cos 0.662, frac_above_0.8 0.253
+  seed 2 | epoch 90 | train_fvu 0.2399 | aux 0.0000 | val_fvu 0.3207 | n_dead 0 | sec 14.8000  seed 1 | epoch 100 | train_fvu 0.1939 | aux 0.0000 | val_fvu 0.3282 | n_dead 0 | sec 31.8000
+
+
+===== en (42269 words) =====
+m=2048 k=16 seed 0: val FVU 0.379 | val cos 0.789 | dead 0 | dense(>10%) 1
+m=2048 k=16 seed 1: val FVU 0.381 | val cos 0.788 | dead 0 | dense(>10%) 1
+m=2048 k=16 seed 2: val FVU 0.380 | val cos 0.788 | dead 0 | dense(>10%) 0
+stability seeds [0, 1]: mean_best_cos 0.536, frac_above_0.8 0.105
+stability seeds [0, 2]: mean_best_cos 0.540, frac_above_0.8 0.114
+stability seeds [1, 2]: mean_best_cos 0.534, frac_above_0.8 0.108
+  seed 1 | epoch 250 | train_fvu 0.2698 | aux 0.0000 | val_fvu 0.4192 | n_dead 0 | sec 58.5000
+  seed 1 | epoch 130 | train_fvu 0.2327 | aux 0.0000 | val_fvu 0.3781 | n_dead 0 | sec 36.3000
+  seed 2 | epoch 100 | train_fvu 0.2362 | aux 0.0000 | val_fvu 0.3193 | n_dead 0 | sec 16.4000
+  seed 2 | epoch 110 | train_fvu 0.2333 | aux 0.0000 | val_fvu 0.3183 | n_dead 0 | sec 18.0000
+  seed 1 | epoch 110 | train_fvu 0.1903 | aux 0.0000 | val_fvu 0.3280 | n_dead 0 | sec 34.9000
+  seed 1 | epoch 260 | train_fvu 0.2695 | aux 0.0000 | val_fvu 0.4194 | n_dead 0 | sec 60.8000
+  seed 1 | epoch 140 | train_fvu 0.2305 | aux 0.0000 | val_fvu 0.3779 | n_dead 0 | sec 39.2000
+  seed 2 | epoch 120 | train_fvu 0.2308 | aux 0.0000 | val_fvu 0.3176 | n_dead 0 | sec 19.6000
+  seed 1 | epoch 270 | train_fvu 0.2692 | aux 0.0000 | val_fvu 0.4195 | n_dead 0 | sec 63.2000
+  seed 1 | epoch 120 | train_fvu 0.1871 | aux 0.0000 | val_fvu 0.3277 | n_dead 0 | sec 38.0000
+  seed 2 | epoch 130 | train_fvu 0.2287 | aux 0.0000 | val_fvu 0.3171 | n_dead 0 | sec 21.2000
+  seed 1 | epoch 150 | train_fvu 0.2287 | aux 0.0000 | val_fvu 0.3780 | n_dead 0 | sec 42.1000
+  seed 2 | epoch 140 | train_fvu 0.2270 | aux 0.0000 | val_fvu 0.3167 | n_dead 0 | sec 22.9000
+  seed 1 | epoch 280 | train_fvu 0.2690 | aux 0.0000 | val_fvu 0.4198 | n_dead 0 | sec 65.5000
+  seed 1 | epoch 130 | train_fvu 0.1846 | aux 0.0000 | val_fvu 0.3278 | n_dead 0 | sec 41.1000
+  seed 2 | epoch 150 | train_fvu 0.2254 | aux 0.0000 | val_fvu 0.3164 | n_dead 0 | sec 24.5000
+  seed 1 | epoch 160 | train_fvu 0.2271 | aux 0.0000 | val_fvu 0.3783 | n_dead 0 | sec 44.9000
+  seed 1 | epoch 290 | train_fvu 0.2686 | aux 0.0000 | val_fvu 0.4198 | n_dead 0 | sec 67.8000
+  seed 2 | epoch 160 | train_fvu 0.2242 | aux 0.0000 | val_fvu 0.3165 | n_dead 0 | sec 26.1000
+  seed 1 | epoch 140 | train_fvu 0.1822 | aux 0.0000 | val_fvu 0.3282 | n_dead 0 | sec 44.1000
+  seed 1 | epoch 299 | train_fvu 0.2687 | aux 0.0000 | val_fvu 0.4198 | n_dead 0 | sec 69.9000
+  seed 2 | epoch 170 | train_fvu 0.2229 | aux 0.0000 | val_fvu 0.3164 | n_dead 0 | sec 27.7000
+  seed 1 | epoch 170 | train_fvu 0.2258 | aux 0.0000 | val_fvu 0.3784 | n_dead 0 | sec 47.8000
+  seed 2 | epoch 180 | train_fvu 0.2221 | aux 0.0000 | val_fvu 0.3164 | n_dead 0 | sec 29.3000
+  seed 1 | epoch 150 | train_fvu 0.1804 | aux 0.0000 | val_fvu 0.3286 | n_dead 0 | sec 47.0000
+  seed 1 | epoch 180 | train_fvu 0.2244 | aux 0.0000 | val_fvu 0.3789 | n_dead 0 | sec 50.5000
+  seed 2 | epoch 190 | train_fvu 0.2213 | aux 0.0000 | val_fvu 0.3164 | n_dead 0 | sec 30.9000
+  seed 2 | epoch 0 | train_fvu 0.7955 | aux 0.0000 | val_fvu 0.7936 | n_dead 0 | sec 0.3000
+  seed 2 | epoch 200 | train_fvu 0.2205 | aux 0.0000 | val_fvu 0.3166 | n_dead 0 | sec 32.5000
+  seed 1 | epoch 160 | train_fvu 0.1788 | aux 0.0000 | val_fvu 0.3291 | n_dead 0 | sec 49.9000
+  seed 1 | epoch 190 | train_fvu 0.2234 | aux 0.0000 | val_fvu 0.3791 | n_dead 0 | sec 53.3000
+  seed 2 | epoch 10 | train_fvu 0.6098 | aux 0.0000 | val_fvu 0.6401 | n_dead 0 | sec 2.6000
+  seed 2 | epoch 210 | train_fvu 0.2198 | aux 0.0000 | val_fvu 0.3165 | n_dead 0 | sec 34.1000
+  seed 2 | epoch 220 | train_fvu 0.2193 | aux 0.0000 | val_fvu 0.3165 | n_dead 0 | sec 35.8000
+  seed 2 | epoch 20 | train_fvu 0.4437 | aux 0.0000 | val_fvu 0.5217 | n_dead 0 | sec 5.0000
+  seed 1 | epoch 170 | train_fvu 0.1773 | aux 0.0000 | val_fvu 0.3296 | n_dead 0 | sec 52.8000
+  seed 1 | epoch 200 | train_fvu 0.2224 | aux 0.0000 | val_fvu 0.3794 | n_dead 0 | sec 56.1000
+  seed 2 | epoch 230 | train_fvu 0.2188 | aux 0.0000 | val_fvu 0.3166 | n_dead 0 | sec 37.4000
+  seed 2 | epoch 30 | train_fvu 0.3817 | aux 0.0000 | val_fvu 0.4820 | n_dead 0 | sec 7.3000
+  seed 1 | epoch 180 | train_fvu 0.1760 | aux 0.0000 | val_fvu 0.3301 | n_dead 0 | sec 55.7000
+  seed 1 | epoch 210 | train_fvu 0.2217 | aux 0.0000 | val_fvu 0.3797 | n_dead 0 | sec 58.8000
+  seed 2 | epoch 240 | train_fvu 0.2184 | aux 0.0000 | val_fvu 0.3166 | n_dead 0 | sec 39.0000
+  seed 2 | epoch 40 | train_fvu 0.3498 | aux 0.0000 | val_fvu 0.4626 | n_dead 0 | sec 9.6000
+  seed 2 | epoch 250 | train_fvu 0.2178 | aux 0.0000 | val_fvu 0.3168 | n_dead 0 | sec 40.6000
+  seed 1 | epoch 220 | train_fvu 0.2209 | aux 0.0000 | val_fvu 0.3798 | n_dead 0 | sec 61.6000
+  seed 1 | epoch 190 | train_fvu 0.1749 | aux 0.0000 | val_fvu 0.3304 | n_dead 0 | sec 58.5000
+  seed 2 | epoch 260 | train_fvu 0.2178 | aux 0.0000 | val_fvu 0.3168 | n_dead 0 | sec 42.2000
+  seed 2 | epoch 50 | train_fvu 0.3306 | aux 0.0000 | val_fvu 0.4499 | n_dead 0 | sec 11.9000
+  seed 2 | epoch 270 | train_fvu 0.2174 | aux 0.0000 | val_fvu 0.3168 | n_dead 0 | sec 43.8000
+  seed 1 | epoch 230 | train_fvu 0.2204 | aux 0.0000 | val_fvu 0.3801 | n_dead 0 | sec 64.3000
+  seed 1 | epoch 200 | train_fvu 0.1739 | aux 0.0000 | val_fvu 0.3310 | n_dead 0 | sec 61.4000
+  seed 2 | epoch 60 | train_fvu 0.3174 | aux 0.0000 | val_fvu 0.4416 | n_dead 0 | sec 14.3000
+  seed 2 | epoch 280 | train_fvu 0.2174 | aux 0.0000 | val_fvu 0.3169 | n_dead 0 | sec 45.4000
+  seed 2 | epoch 290 | train_fvu 0.2172 | aux 0.0000 | val_fvu 0.3169 | n_dead 0 | sec 47.0000
+  seed 1 | epoch 240 | train_fvu 0.2196 | aux 0.0000 | val_fvu 0.3806 | n_dead 0 | sec 67.0000
+  seed 1 | epoch 210 | train_fvu 0.1731 | aux 0.0000 | val_fvu 0.3314 | n_dead 0 | sec 64.2000
+  seed 2 | epoch 70 | train_fvu 0.3082 | aux 0.0000 | val_fvu 0.4357 | n_dead 0 | sec 16.6000
+  seed 2 | epoch 299 | train_fvu 0.2171 | aux 0.0000 | val_fvu 0.3170 | n_dead 0 | sec 48.5000
+  seed 2 | epoch 80 | train_fvu 0.3010 | aux 0.0000 | val_fvu 0.4314 | n_dead 0 | sec 18.9000
+  seed 1 | epoch 250 | train_fvu 0.2193 | aux 0.0000 | val_fvu 0.3808 | n_dead 0 | sec 69.7000
+  seed 1 | epoch 220 | train_fvu 0.1723 | aux 0.0000 | val_fvu 0.3321 | n_dead 0 | sec 67.0000
+  seed 2 | epoch 90 | train_fvu 0.2954 | aux 0.0000 | val_fvu 0.4280 | n_dead 0 | sec 21.2000
+  seed 1 | epoch 260 | train_fvu 0.2190 | aux 0.0000 | val_fvu 0.3812 | n_dead 0 | sec 72.4000
+  seed 1 | epoch 230 | train_fvu 0.1718 | aux 0.0000 | val_fvu 0.3325 | n_dead 0 | sec 69.8000
+  seed 2 | epoch 100 | train_fvu 0.2914 | aux 0.0000 | val_fvu 0.4258 | n_dead 0 | sec 23.5000
+  seed 1 | epoch 270 | train_fvu 0.2186 | aux 0.0000 | val_fvu 0.3813 | n_dead 0 | sec 75.1000
+  seed 1 | epoch 240 | train_fvu 0.1711 | aux 0.0000 | val_fvu 0.3330 | n_dead 0 | sec 72.6000
+  seed 2 | epoch 110 | train_fvu 0.2877 | aux 0.0000 | val_fvu 0.4242 | n_dead 0 | sec 25.8000
+  seed 1 | epoch 280 | train_fvu 0.2183 | aux 0.0000 | val_fvu 0.3814 | n_dead 0 | sec 77.8000
+  seed 1 | epoch 250 | train_fvu 0.1707 | aux 0.0000 | val_fvu 0.3332 | n_dead 0 | sec 75.4000
+
+===== en (42269 words) =====
+m=2048 k=32 seed 0: val FVU 0.318 | val cos 0.828 | dead 0 | dense(>10%) 6
+m=2048 k=32 seed 1: val FVU 0.319 | val cos 0.827 | dead 0 | dense(>10%) 4
+m=2048 k=32 seed 2: val FVU 0.317 | val cos 0.828 | dead 0 | dense(>10%) 4
+stability seeds [0, 1]: mean_best_cos 0.408, frac_above_0.8 0.039
+stability seeds [0, 2]: mean_best_cos 0.409, frac_above_0.8 0.040
+stability seeds [1, 2]: mean_best_cos 0.410, frac_above_0.8 0.044
+  seed 2 | epoch 120 | train_fvu 0.2850 | aux 0.0000 | val_fvu 0.4229 | n_dead 0 | sec 28.1000
+  seed 1 | epoch 290 | train_fvu 0.2180 | aux 0.0000 | val_fvu 0.3816 | n_dead 0 | sec 80.5000
+  seed 2 | epoch 130 | train_fvu 0.2824 | aux 0.0000 | val_fvu 0.4222 | n_dead 0 | sec 30.5000
+  seed 1 | epoch 260 | train_fvu 0.1703 | aux 0.0000 | val_fvu 0.3335 | n_dead 0 | sec 78.2000
+  seed 1 | epoch 299 | train_fvu 0.2180 | aux 0.0000 | val_fvu 0.3816 | n_dead 0 | sec 82.9000
+  seed 2 | epoch 140 | train_fvu 0.2804 | aux 0.0000 | val_fvu 0.4218 | n_dead 0 | sec 32.8000
+  seed 1 | epoch 270 | train_fvu 0.1700 | aux 0.0000 | val_fvu 0.3339 | n_dead 0 | sec 81.1000
+  seed 2 | epoch 150 | train_fvu 0.2786 | aux 0.0000 | val_fvu 0.4213 | n_dead 0 | sec 35.1000
+  seed 1 | epoch 280 | train_fvu 0.1697 | aux 0.0000 | val_fvu 0.3341 | n_dead 0 | sec 83.9000
+  seed 2 | epoch 160 | train_fvu 0.2768 | aux 0.0000 | val_fvu 0.4209 | n_dead 0 | sec 37.4000
+  seed 1 | epoch 290 | train_fvu 0.1694 | aux 0.0000 | val_fvu 0.3343 | n_dead 0 | sec 86.7000
+  seed 2 | epoch 170 | train_fvu 0.2756 | aux 0.0000 | val_fvu 0.4206 | n_dead 0 | sec 39.7000
+  seed 2 | epoch 0 | train_fvu 0.7352 | aux 0.0000 | val_fvu 0.7308 | n_dead 0 | sec 0.3000
+  seed 1 | epoch 299 | train_fvu 0.1694 | aux 0.0000 | val_fvu 0.3344 | n_dead 0 | sec 89.2000
+  seed 2 | epoch 180 | train_fvu 0.2747 | aux 0.0000 | val_fvu 0.4206 | n_dead 0 | sec 42.0000
+  seed 2 | epoch 10 | train_fvu 0.5256 | aux 0.0000 | val_fvu 0.5613 | n_dead 0 | sec 3.0000
+  seed 2 | epoch 190 | train_fvu 0.2738 | aux 0.0000 | val_fvu 0.4207 | n_dead 0 | sec 44.4000
+  seed 2 | epoch 20 | train_fvu 0.3845 | aux 0.0000 | val_fvu 0.4661 | n_dead 0 | sec 5.7000
+  seed 2 | epoch 200 | train_fvu 0.2728 | aux 0.0000 | val_fvu 0.4207 | n_dead 0 | sec 46.7000
+  seed 2 | epoch 0 | train_fvu 0.8169 | aux 0.0000 | val_fvu 0.8048 | n_dead 0 | sec 0.4000
+  seed 2 | epoch 30 | train_fvu 0.3294 | aux 0.0000 | val_fvu 0.4299 | n_dead 0 | sec 8.4000
+  seed 2 | epoch 210 | train_fvu 0.2720 | aux 0.0000 | val_fvu 0.4207 | n_dead 0 | sec 49.0000
+  seed 2 | epoch 10 | train_fvu 0.4341 | aux 0.0000 | val_fvu 0.4633 | n_dead 0 | sec 3.1000
+  seed 2 | epoch 220 | train_fvu 0.2714 | aux 0.0000 | val_fvu 0.4206 | n_dead 0 | sec 51.3000
+  seed 2 | epoch 40 | train_fvu 0.2996 | aux 0.0000 | val_fvu 0.4104 | n_dead 0 | sec 11.1000
+  seed 2 | epoch 230 | train_fvu 0.2707 | aux 0.0000 | val_fvu 0.4208 | n_dead 0 | sec 53.6000
+  seed 2 | epoch 20 | train_fvu 0.3225 | aux 0.0000 | val_fvu 0.3967 | n_dead 0 | sec 5.9000
+  seed 2 | epoch 50 | train_fvu 0.2810 | aux 0.0000 | val_fvu 0.3984 | n_dead 0 | sec 13.8000
+  seed 2 | epoch 240 | train_fvu 0.2704 | aux 0.0000 | val_fvu 0.4209 | n_dead 0 | sec 56.0000
+  seed 2 | epoch 30 | train_fvu 0.2755 | aux 0.0000 | val_fvu 0.3697 | n_dead 0 | sec 8.8000
+  seed 2 | epoch 60 | train_fvu 0.2682 | aux 0.0000 | val_fvu 0.3909 | n_dead 0 | sec 16.6000
+  seed 2 | epoch 250 | train_fvu 0.2696 | aux 0.0000 | val_fvu 0.4209 | n_dead 0 | sec 58.3000
+  seed 2 | epoch 40 | train_fvu 0.2492 | aux 0.0000 | val_fvu 0.3543 | n_dead 0 | sec 11.6000
+  seed 2 | epoch 70 | train_fvu 0.2589 | aux 0.0000 | val_fvu 0.3855 | n_dead 0 | sec 19.3000
+  seed 2 | epoch 260 | train_fvu 0.2695 | aux 0.0000 | val_fvu 0.4209 | n_dead 0 | sec 60.6000
+  seed 2 | epoch 50 | train_fvu 0.2320 | aux 0.0000 | val_fvu 0.3445 | n_dead 0 | sec 14.4000
+  seed 2 | epoch 80 | train_fvu 0.2519 | aux 0.0000 | val_fvu 0.3818 | n_dead 0 | sec 22.1000
+  seed 2 | epoch 270 | train_fvu 0.2692 | aux 0.0000 | val_fvu 0.4210 | n_dead 0 | sec 62.9000
+  seed 2 | epoch 280 | train_fvu 0.2692 | aux 0.0000 | val_fvu 0.4211 | n_dead 0 | sec 65.3000
+  seed 2 | epoch 60 | train_fvu 0.2199 | aux 0.0000 | val_fvu 0.3380 | n_dead 0 | sec 17.3000
+  seed 2 | epoch 90 | train_fvu 0.2462 | aux 0.0000 | val_fvu 0.3793 | n_dead 0 | sec 24.9000
+  seed 2 | epoch 290 | train_fvu 0.2688 | aux 0.0000 | val_fvu 0.4211 | n_dead 0 | sec 67.6000
+  seed 2 | epoch 100 | train_fvu 0.2419 | aux 0.0000 | val_fvu 0.3778 | n_dead 0 | sec 27.8000
+  seed 2 | epoch 70 | train_fvu 0.2110 | aux 0.0000 | val_fvu 0.3339 | n_dead 0 | sec 20.2000
+  seed 2 | epoch 299 | train_fvu 0.2690 | aux 0.0000 | val_fvu 0.4212 | n_dead 0 | sec 69.7000
+  seed 2 | epoch 110 | train_fvu 0.2383 | aux 0.0000 | val_fvu 0.3771 | n_dead 0 | sec 30.7000
+  seed 2 | epoch 80 | train_fvu 0.2040 | aux 0.0000 | val_fvu 0.3310 | n_dead 0 | sec 23.2000
+
+===== en (42269 words) =====
+m=4096 k=8 seed 0: val FVU 0.421 | val cos 0.760 | dead 0 | dense(>10%) 0
+m=4096 k=8 seed 1: val FVU 0.420 | val cos 0.761 | dead 0 | dense(>10%) 0
+m=4096 k=8 seed 2: val FVU 0.421 | val cos 0.761 | dead 0 | dense(>10%) 0
+stability seeds [0, 1]: mean_best_cos 0.597, frac_above_0.8 0.159
+stability seeds [0, 2]: mean_best_cos 0.597, frac_above_0.8 0.161
+stability seeds [1, 2]: mean_best_cos 0.598, frac_above_0.8 0.157
+  seed 2 | epoch 120 | train_fvu 0.2352 | aux 0.0000 | val_fvu 0.3769 | n_dead 0 | sec 33.6000
+  seed 2 | epoch 90 | train_fvu 0.1986 | aux 0.0000 | val_fvu 0.3291 | n_dead 0 | sec 26.2000
+  seed 2 | epoch 130 | train_fvu 0.2326 | aux 0.0000 | val_fvu 0.3765 | n_dead 0 | sec 36.4000
+  seed 2 | epoch 100 | train_fvu 0.1941 | aux 0.0000 | val_fvu 0.3281 | n_dead 0 | sec 29.2000
+  seed 2 | epoch 140 | train_fvu 0.2305 | aux 0.0000 | val_fvu 0.3764 | n_dead 0 | sec 39.3000
+  seed 2 | epoch 110 | train_fvu 0.1904 | aux 0.0000 | val_fvu 0.3279 | n_dead 0 | sec 32.2000
+  seed 2 | epoch 150 | train_fvu 0.2286 | aux 0.0000 | val_fvu 0.3765 | n_dead 0 | sec 42.1000
+  seed 2 | epoch 120 | train_fvu 0.1874 | aux 0.0000 | val_fvu 0.3281 | n_dead 0 | sec 35.2000
+  seed 2 | epoch 160 | train_fvu 0.2269 | aux 0.0000 | val_fvu 0.3767 | n_dead 0 | sec 44.9000
+  seed 2 | epoch 130 | train_fvu 0.1846 | aux 0.0000 | val_fvu 0.3279 | n_dead 0 | sec 38.2000
+  seed 2 | epoch 170 | train_fvu 0.2253 | aux 0.0000 | val_fvu 0.3767 | n_dead 0 | sec 47.7000
+  seed 2 | epoch 140 | train_fvu 0.1825 | aux 0.0000 | val_fvu 0.3283 | n_dead 0 | sec 41.2000
+  seed 2 | epoch 180 | train_fvu 0.2244 | aux 0.0000 | val_fvu 0.3770 | n_dead 0 | sec 50.4000
+
+===== en (42269 words) =====
+m=4096 k=16 seed 0: val FVU 0.380 | val cos 0.789 | dead 0 | dense(>10%) 0
+m=4096 k=16 seed 1: val FVU 0.382 | val cos 0.788 | dead 0 | dense(>10%) 0
+m=4096 k=16 seed 2: val FVU 0.380 | val cos 0.789 | dead 0 | dense(>10%) 0
+stability seeds [0, 1]: mean_best_cos 0.469, frac_above_0.8 0.049
+stability seeds [0, 2]: mean_best_cos 0.468, frac_above_0.8 0.049
+stability seeds [1, 2]: mean_best_cos 0.464, frac_above_0.8 0.048
+
+===== en (42269 words) =====
+m=4096 k=32 seed 0: val FVU 0.335 | val cos 0.819 | dead 0 | dense(>10%) 2
+m=4096 k=32 seed 1: val FVU 0.334 | val cos 0.820 | dead 0 | dense(>10%) 3
+m=4096 k=32 seed 2: val FVU 0.335 | val cos 0.819 | dead 0 | dense(>10%) 2
+stability seeds [0, 1]: mean_best_cos 0.360, frac_above_0.8 0.014
+stability seeds [0, 2]: mean_best_cos 0.358, frac_above_0.8 0.015
+stability seeds [1, 2]: mean_best_cos 0.362, frac_above_0.8 0.014
+  seed 2 | epoch 150 | train_fvu 0.1805 | aux 0.0000 | val_fvu 0.3288 | n_dead 0 | sec 44.1000
+  seed 2 | epoch 190 | train_fvu 0.2233 | aux 0.0000 | val_fvu 0.3773 | n_dead 0 | sec 53.2000
+  seed 2 | epoch 160 | train_fvu 0.1789 | aux 0.0000 | val_fvu 0.3293 | n_dead 0 | sec 47.0000
+  seed 2 | epoch 200 | train_fvu 0.2223 | aux 0.0000 | val_fvu 0.3775 | n_dead 0 | sec 55.9000
+  seed 2 | epoch 170 | train_fvu 0.1774 | aux 0.0000 | val_fvu 0.3299 | n_dead 0 | sec 49.9000
+  seed 2 | epoch 210 | train_fvu 0.2215 | aux 0.0000 | val_fvu 0.3777 | n_dead 0 | sec 58.6000
+  seed 2 | epoch 180 | train_fvu 0.1762 | aux 0.0000 | val_fvu 0.3306 | n_dead 0 | sec 52.7000
+  seed 2 | epoch 220 | train_fvu 0.2208 | aux 0.0000 | val_fvu 0.3780 | n_dead 0 | sec 61.3000
+  seed 2 | epoch 190 | train_fvu 0.1751 | aux 0.0000 | val_fvu 0.3311 | n_dead 0 | sec 55.6000
+  seed 2 | epoch 230 | train_fvu 0.2200 | aux 0.0000 | val_fvu 0.3783 | n_dead 0 | sec 64.0000
+  seed 2 | epoch 200 | train_fvu 0.1741 | aux 0.0000 | val_fvu 0.3317 | n_dead 0 | sec 58.5000
+  seed 2 | epoch 240 | train_fvu 0.2195 | aux 0.0000 | val_fvu 0.3787 | n_dead 0 | sec 66.7000
+  seed 2 | epoch 210 | train_fvu 0.1731 | aux 0.0000 | val_fvu 0.3324 | n_dead 0 | sec 61.3000
+  seed 2 | epoch 250 | train_fvu 0.2189 | aux 0.0000 | val_fvu 0.3789 | n_dead 0 | sec 69.4000
+  seed 2 | epoch 220 | train_fvu 0.1725 | aux 0.0000 | val_fvu 0.3328 | n_dead 0 | sec 64.2000
+  seed 2 | epoch 260 | train_fvu 0.2188 | aux 0.0000 | val_fvu 0.3792 | n_dead 0 | sec 72.1000
+  seed 2 | epoch 230 | train_fvu 0.1718 | aux 0.0000 | val_fvu 0.3334 | n_dead 0 | sec 67.0000
+  seed 2 | epoch 270 | train_fvu 0.2182 | aux 0.0000 | val_fvu 0.3793 | n_dead 0 | sec 74.8000
+  seed 2 | epoch 240 | train_fvu 0.1713 | aux 0.0000 | val_fvu 0.3338 | n_dead 0 | sec 69.8000
+  seed 2 | epoch 280 | train_fvu 0.2182 | aux 0.0000 | val_fvu 0.3796 | n_dead 0 | sec 77.5000
+  seed 2 | epoch 290 | train_fvu 0.2180 | aux 0.0000 | val_fvu 0.3797 | n_dead 0 | sec 80.2000
+  seed 2 | epoch 250 | train_fvu 0.1707 | aux 0.0000 | val_fvu 0.3342 | n_dead 0 | sec 72.6000
+  seed 2 | epoch 299 | train_fvu 0.2179 | aux 0.0000 | val_fvu 0.3799 | n_dead 0 | sec 82.6000
+  seed 2 | epoch 260 | train_fvu 0.1705 | aux 0.0000 | val_fvu 0.3344 | n_dead 0 | sec 75.4000
+  seed 2 | epoch 270 | train_fvu 0.1701 | aux 0.0000 | val_fvu 0.3347 | n_dead 0 | sec 78.3000
+  seed 2 | epoch 280 | train_fvu 0.1700 | aux 0.0000 | val_fvu 0.3349 | n_dead 0 | sec 81.1000
+  seed 2 | epoch 290 | train_fvu 0.1697 | aux 0.0000 | val_fvu 0.3351 | n_dead 0 | sec 83.9000
+  seed 2 | epoch 299 | train_fvu 0.1696 | aux 0.0000 | val_fvu 0.3353 | n_dead 0 | sec 86.4000
+Stopping app - local entrypoint completed.
+✓ App completed. View run at https://modal.com/apps/gargik/main/ap-VsBee1uqNDR3UNK616MjEH
+✓ Initialized. View run at https://modal.com/apps/gargik/main/ap-d6GVkNcldEEUZiSurzA084
+✓ Created objects.
+├── 🔨 Created mount /Users/gargikale/MLSSProject/modal_analyze.py
+├── 🔨 Created function list_runs.
+└── 🔨 Created function analyze_remote.
+Analysing 27 runs: en_m1024_k16, en_m1024_k32, en_m1024_k8, en_m2048_k16, en_m2048_k32, en_m2048_k8, en_m4096_k16, en_m4096_k32, en_m4096_k8, hi_m1024_k16, hi_m1024_k32, hi_m1024_k8, hi_m2048_k16, hi_m2048_k32, hi_m2048_k8, hi_m4096_k16, hi_m4096_k32, hi_m4096_k8, mr_m1024_k16, mr_m1024_k32, mr_m1024_k8, mr_m2048_k16, mr_m2048_k32, mr_m2048_k8, mr_m4096_k16, mr_m4096_k32, mr_m4096_k8
+analysing en_m1024_k16
+analysing en_m1024_k32
+analysing en_m1024_k8
+analysing en_m2048_k16
+analysing en_m2048_k32
+analysing en_m2048_k8
+analysing en_m4096_k32
+analysing en_m4096_k16
+analysing en_m4096_k8
+analysing hi_m1024_k16
+analysing hi_m1024_k32analysing hi_m1024_k8
+
+analysing hi_m2048_k16
+analysing hi_m2048_k32
+analysing hi_m2048_k8
+analysing hi_m4096_k32
+analysing hi_m4096_k16analysing hi_m4096_k8
+
+analysing mr_m1024_k16
+analysing mr_m1024_k32
+analysing mr_m1024_k8
+analysing mr_m2048_k16
+analysing mr_m2048_k32
+analysing mr_m2048_k8
+analysing mr_m4096_k16
+[modal-client] 2026-12-09T12:44:16-0600 Loop attempt for _run_app.<locals>.heartbeat failed
+Traceback (most recent call last):
+  File "/opt/homebrew/anaconda3/lib/python3.13/site-packages/modal/_grpc_client.py", line 158, in direct
+    return await self.client._call_unary(self.wrapped_method, req, timeout=timeout, metadata=metadata)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/anaconda3/lib/python3.13/site-packages/modal/client.py", line 347, in _call_unary
+    return await self._call_safely(coro, grpclib_method.name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/anaconda3/lib/python3.13/site-packages/modal/client.py", line 304, in _call_safely
+    return await request_task
+           ^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/anaconda3/lib/python3.13/site-packages/grpclib/client.py", line 912, in __call__
+    await stream.send_message(message, end=True)
+  File "/opt/homebrew/anaconda3/lib/python3.13/site-packages/grpclib/client.py", line 242, in send_message
+    await self.send_request()
+  File "/opt/homebrew/anaconda3/lib/python3.13/site-packages/grpclib/client.py", line 174, in send_request
+    protocol = await self._channel.__connect__()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/anaconda3/lib/python3.13/site-packages/grpclib/client.py", line 748, in __connect__
+    self._protocol = await self._create_connection()
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/anaconda3/lib/python3.13/site-packages/grpclib/client.py", line 725, in _create_connection
+    _, protocol = await self._loop.create_connection(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<8 lines>...
+    )
+    ^
+  File "/opt/homebrew/anaconda3/lib/python3.13/asyncio/base_events.py", line 1117, in create_connection
+    infos = await self._ensure_resolved(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        (host, port), family=family,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        type=socket.SOCK_STREAM, proto=proto, flags=flags, loop=self)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/anaconda3/lib/python3.13/asyncio/base_events.py", line 1500, in _ensure_resolved
+    return await loop.getaddrinfo(host, port, family=family, type=type,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                  proto=proto, flags=flags)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/anaconda3/lib/python3.13/asyncio/base_events.py", line 939, in getaddrinfo
+    return await self.run_in_executor(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        None, getaddr_func, host, port, family, type, proto, flags)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/anaconda3/lib/python3.13/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "/opt/homebrew/anaconda3/lib/python3.13/socket.py", line 977, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 8] nodename nor servname provided, or not known
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/homebrew/anaconda3/lib/python3.13/site-packages/modal/_utils/async_utils.py", line 574, in loop_coro
+    await asyncio.wait_for(async_f(), timeout=timeout)
+  File "/opt/homebrew/anaconda3/lib/python3.13/asyncio/tasks.py", line 507, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/opt/homebrew/anaconda3/lib/python3.13/site-packages/modal/runner.py", line 66, in _heartbeat
+    await client.stub.AppHeartbeat(request, retry=Retry(attempt_timeout=HEARTBEAT_TIMEOUT))
+modal.exception.ConnectionError: [Errno 8] nodename nor servname provided, or not known
+╭─ Error ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ [Errno 8] nodename nor servname provided, or not known                                                                                                   │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
