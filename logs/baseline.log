@@ -1,0 +1,22 @@
+✓ Initialized. View run at https://modal.com/apps/gargik/main/ap-frAFLrm7VNUStZ7lN9U15c
+✓ Created objects.
+├── 🔨 Created mount /Users/gargikale/MLSSProject/modal_baseline.py
+└── 🔨 Created function baseline_remote.
+baseline hi_m2048_k16
+baseline mr_m2048_k16
+
+=== mean over the 5 base tests and 3 seeds: WEAT effect size ===
+hi: variance kept SAE 56% | PCA 56% (r=101) | random 56% (r=168)
+    original +0.93
+    SAE     kept +0.82  leftover +0.06
+    PCA     kept +1.01  leftover -0.28
+    random  kept +0.87  leftover +0.62
+mr: variance kept SAE 59% | PCA 59% (r=103) | random 59% (r=178)
+    original +0.78
+    SAE     kept +0.88  leftover -0.11
+    PCA     kept +0.83  leftover -0.12
+    random  kept +0.67  leftover +0.58
+
+Wrote results_v4/baseline.csv
+Stopping app - local entrypoint completed.
+✓ App completed. View run at https://modal.com/apps/gargik/main/ap-frAFLrm7VNUStZ7lN9U15c

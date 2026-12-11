@@ -21,8 +21,8 @@
 \definecolor{hindi}{HTML}{257de0}
 \definecolor{marathi}{HTML}{f47230}
 \definecolor{ink2}{HTML}{555555}
-\newcommand{\hi}{\textcolor{hindi}{\textbf{Hindi}}}
-\newcommand{\mr}{\textcolor{marathi}{\textbf{Marathi}}}
+\newcommand{\hi}{\textcolor{hindi}{Hindi}}
+\newcommand{\mr}{\textcolor{marathi}{Marathi}}
 \newcommand{\no}{\textcolor{ink2}{---}}
 
 \newlength{\sepwidth}
@@ -51,14 +51,14 @@
 
 \begin{block}{Problem}
 \begin{itemize}
-  \item Social scientists measure stereotypes in word embeddings with \textbf{WEAT} (Caliskan et al.\ 2017): which of two word lists (e.g.\ female vs male words) a target word sits closer to.
-  \item WEAT answers only the question asked. It can't show whether the category exists as a concept, or \textbf{what the word lists actually pick up}.
-  \item This matters most outside English. Hindi (528M native speakers) and Marathi (83M), India's 1st and 3rd largest languages (Census 2011), have \textbf{grammatical gender} and divisions (\textbf{religion, caste, region}) English-built tests ignore.
+  \item WEAT, from Caliskan et al., is a way of measuring stereotypes in word embeddings that can help social scientists: it asks which of two word lists, such as female and male words, a target word sits closer to.
+  \item WEAT answers only the question asked. It can't show whether the category exists as a concept, or what the word lists actually pick up.
+  \item Most WEAT tests were written for English. Hindi and Marathi, India's 1st and 3rd largest languages with 528M and 83M native speakers by the 2011 Census, add grammatical gender and social divisions such as caste and region that those tests don't cover.
 \end{itemize}
 \end{block}
 
 \begin{alertblock}{Question}
-Do bias tests measure what they claim to in Hindi and Marathi? We use sparse autoencoders (SAEs) to audit them: which social categories the embeddings really encode, where measured bias lives, and what WEAT's word lists pick up.
+What do WEAT's word lists actually capture in Hindi and Marathi, and where does the bias it measures live? I use sparse autoencoders (SAEs) to look inside the embeddings: which social categories they encode, and which of them WEAT's word lists pick up.
 \end{alertblock}
 
 \begin{block}{Approach}
@@ -68,25 +68,23 @@ Do bias tests measure what they claim to in Hindi and Marathi? We use sparse aut
   key/.style={box, fill=lightmaroon},
   arr/.style={-{Latex[length=7mm,width=7mm]}, line width=1.5mm, ink2}]
   \node[box] (a) {\textbf{Word vectors}\\[2mm] fastText, Common Crawl + Wikipedia\\[2mm] \hi{} 74,674 words\\ \mr{} 80,716 words};
-  \node[key, right=1.05cm of a] (b) {\textbf{Sparse autoencoder}\\[2mm] every word rebuilt from \textbf{16} of \textbf{2,048} learned features\\[2mm] \emph{no labels given}};
-  \node[box, right=1.05cm of b] (c) {\textbf{Locate social features}\\[2mm] seed words, e.g.\\ \dv{माँ बहन पत्नी} vs\\ \dv{पिता भाई पति}};
+  \node[key, right=1.05cm of a] (b) {\textbf{Sparse autoencoder}\\[2mm] every word rebuilt from 16 of 2,048 learned features};
+  \node[box, right=1.05cm of b] (c) {\textbf{Locate social features}\\[2mm] sample words, e.g.\\ mother, sister vs\\ father, brother};
   \node[box, right=1.05cm of c] (d) {\textbf{Compare with WEAT}\\[2mm] same words,\\ same vectors};
   \draw[arr] (a) -- (b); \draw[arr] (b) -- (c); \draw[arr] (c) -- (d);
 \end{tikzpicture}
 
 \vspace{1ex}
 \raggedright
-\textbf{TopK SAE} (Gao et al.\ 2024):\quad
+TopK SAE from Gao et al.:\quad
 $z=\operatorname{TopK}_{16}\big(\mathrm{ReLU}(W_{\text{enc}}(x-b)+b_{\text{enc}})\big)$,\quad $\hat x = W_{\text{dec}}^{\top}z+b$
 
 \vspace{0.6ex}
-\textbf{A social feature counts only if} it beats a permutation test that searches all 2,048 features, and it recurs across \textbf{27 SAEs per language} (3 seeds $\times$ 9 sizes, $m\in\{1024,2048,4096\}$, $k\in\{8,16,32\}$).
+A feature is found in an SAE if it beats a permutation test that searches all 2,048 features, at $p<.05$. I train 27 SAEs per language, 3 runs at each of 9 sizes with $m\in\{1024,2048,4096\}$ and $k\in\{8,16,32\}$, and score each social feature two ways: robust, how often it is found, and repeat, how similar it is across the 3 runs.
 
 \vspace{1ex}
-\centering\begin{minipage}[b]{0.585\linewidth}\includegraphics[width=\linewidth]{figures/p5_trust.pdf}\end{minipage}\hfill\begin{minipage}[b]{0.405\linewidth}\includegraphics[width=\linewidth]{figures/p1_census_sq.pdf}\end{minipage}
+\centering\begin{minipage}[b]{0.55\linewidth}\includegraphics[width=\linewidth]{figures/p5_trust.pdf}\end{minipage}\hfill\begin{minipage}[b]{0.38\linewidth}\includegraphics[width=\linewidth]{figures/p1_census_sq.pdf}\end{minipage}
 
-\raggedright\small
-\textbf{Left:} ``found'' = passes the significance test. The default SAE ($m{=}2048$, $k{=}16$) explains 46\% (\hi) / 51\% (\mr) of the variance of unseen words (57\% / 60\% for training words).
 \end{block}
 
 \end{column}
@@ -95,50 +93,50 @@ $z=\operatorname{TopK}_{16}\big(\mathrm{ReLU}(W_{\text{enc}}(x-b)+b_{\text{enc}}
 % =====================================================================  COLUMN 2
 \begin{column}{0.33\paperwidth}
 
-\begin{block}{1 · The SAE finds social categories on its own}
+\begin{block}{1 · The SAE finds social categories}
 
 \vspace{1ex}
 \renewcommand{\arraystretch}{1.04}\setlength{\tabcolsep}{0.3cm}\small
-\begin{tabular}{@{}l l l l r r@{}}
+{\centering\begin{tabular}{@{}l l l r r@{}}
 \toprule
- & \textbf{Category} & \textbf{Top words of the feature} & \textbf{What it captures} & \textbf{Robust} & \textbf{Repeat} \\
+ & Category & What it captures & Robust & Repeat \\
 \midrule
-\hi & female & \dv{सासू सास ननद बहू जेठानी देवरानी} & female in-laws & 85\% & 0.67 \\
-\hi & male & \dv{सगे नातेदार रिश्तेदार करीबी} & relatives in general & \textcolor{ink2}{11\%} & \textcolor{ink2}{0.20} \\
-\hi & Muslim names & \dv{अहमद जमील एजाज जहूर शफीक अली} & Muslim given names & \textbf{100\%} & \textbf{0.99} \\
-\hi & Hindu names & \dv{रामलखन रामअवध हरीशंकर बिजेंद्र} & north Indian Hindu names & \textbf{100\%} & 0.71 \\
-\hi & Muslim terms & \dv{फ़तवे इस्लामी शरीअत नमाज़ उलमा} & Islamic vocabulary & 96\% & 0.61 \\
-\hi & Hindu terms & \no & no feature of its own & \textcolor{ink2}{0\%} & \no \\
-\hi & south India & \dv{तमिलनाडु तमिल मदुरै कांचीपुरम} & Tamil Nadu & 96\% & 0.92 \\
-\hi & dominant caste & \dv{शर्मा मल्होत्रा वर्मा गुप्ता मुखर्जी} & Hindu surnames (see 3) & 93\% & 0.85 \\
-\hi & marginalised caste & \dv{जाति पिछड़ी दलित सवर्णों जातियों} & caste vocabulary in general & 78\% & 0.85 \\
+\hi & female & female in-laws & 85\% & 0.67 \\
+\hi & male & relatives in general & 11\% & 0.20 \\
+\hi & Muslim names & Muslim given names & 100\% & 0.99 \\
+\hi & Hindu names & north Indian Hindu names & 100\% & 0.71 \\
+\hi & Muslim terms & Islamic vocabulary & 96\% & 0.61 \\
+\hi & Hindu terms & no feature of its own & 0\% & \no \\
+\hi & south India & Tamil Nadu & 96\% & 0.92 \\
+\hi & dominant caste & Hindu surnames & 93\% & 0.85 \\
+\hi & marginalised caste & caste vocabulary in general & 78\% & 0.85 \\
 \midrule
-\mr & female & \dv{पत्नी उमाबाई नगरसेविका अभिनेत्री कन्या} & women's names, feminine forms & 44\% & 0.63 \\
-\mr & Muslim names, terms & \dv{फारुक युनुस झफर हसीब रशिद अखलाक} & one shared Muslim feature & \textbf{100\%} & \textbf{0.99} \\
-\mr & Hindu terms & \no & no feature of its own & \textcolor{ink2}{19\%} & \no \\
-\mr & dominant caste & \dv{केळकर देशपांडे वझे सोवनी} & Brahmin surnames & 52\% & 0.78 \\
-\mr & marginalised caste & \no & no feature of its own & \textcolor{ink2}{4\%} & \no \\
+\mr & female & women's names, feminine forms & 44\% & 0.63 \\
+\mr & Muslim names, terms & one shared Muslim feature & 100\% & 0.99 \\
+\mr & Hindu terms & no feature of its own & 19\% & \no \\
+\mr & dominant caste & Brahmin surnames & 52\% & 0.78 \\
+\mr & marginalised caste & no feature of its own & 4\% & \no \\
 \midrule
-\textbf{English} & female & lady woman womanhood she & womanhood, `she' & 93\% & 0.95 \\
-\textbf{English} & male & manly man fella guy & casual maleness & 41\% & 0.49 \\
+English & female & womanhood, `she' & 93\% & 0.95 \\
+English & male & casual maleness & 41\% & 0.49 \\
 \bottomrule
-\end{tabular}
+\end{tabular}\par}
 
-\vspace{0.6ex}
-{\footnotesize\textbf{Robust}: share of the 27 SAEs whose best feature for the category passes the permutation test ($p<.05$). \textbf{Repeat}: average similarity across 3 runs (1 = identical). \textbf{English}: control, gender only (42,269 words). \textbf{Published lists} (Malik et al.\ 2022, \hi): the same features reappear (female in-laws 63\%; Muslim names 100\%, 0.99; Muslim terms 96\%), and male, Hindu terms and caste names alone still get none.}
+\vspace{0.6ex}\normalsize\raggedright
+{With Malik et al.'s published \hi{} lists, the same features reappear, and male, Hindu terms and caste names alone still get none.\par}
 
-{\small \textbf{All three languages have a female feature, but its anchor differs:} \textbf{intrinsic} in English (woman, lady, she; covers 98\% of female seed words), \textbf{relational} in \hi{} (\dv{सास ननद बहू}, relationships by marriage; 68\%), and names and feminine forms in \mr{} (63\%).\par}
+{All three languages have a female feature, but its anchor differs. In English it is intrinsic, built on woman, lady and she; in \hi{} it is relational, built on in-laws like \dv{सास}, \dv{ननद} and \dv{बहू}; in \mr{} it rests on names and feminine forms.\par}
 
 \vspace{0.4ex}
-{\small \textbf{The ``marked'' category gets a feature, the default does not:} female but not male, Muslim terms but not Hindu terms. English is milder (a male feature in 41\% of SAEs vs 11\%).\par}
+{Female words and Muslim religious terms get a feature of their own, while male words and Hindu religious terms don't. That suggests the embeddings treat male and Hindu as the default, so they look like ordinary words. English is milder, with a male feature in 41\% of SAEs against 11\%.\par}
 \end{block}
 
 \begin{block}{2 · Where the bias WEAT measures lives}
 \centering\includegraphics[width=\linewidth]{figures/p6_decomp.pdf}
 \raggedright
 \begin{itemize}
-  \item \textbf{The SAE holds all of it:} WEAT on the SAE's rebuilt words keeps the full effect; the part it can't rebuild carries almost none, at every SAE size and with Malik et al.'s lists (1.09 $\to$ 1.01). Word by word, SAE and WEAT agree ($\rho$ = .51--.77).
-  \item \textbf{Only about half sits in named social features;} the rest is spread over many others.
+  \item The SAE rebuilds only about half of each word vector, 46--51\%, yet that half holds almost all of WEAT's bias: the part it can't rebuild carries almost none, at every SAE size and with Malik et al.'s lists. Word by word, SAE and WEAT scores agree, with correlations of .51--.77.
+  \item About half of the total bias sits in the named social features; the rest is spread over many others.
 \end{itemize}
 \end{block}
 
@@ -148,34 +146,28 @@ $z=\operatorname{TopK}_{16}\big(\mathrm{ReLU}(W_{\text{enc}}(x-b)+b_{\text{enc}}
 % =====================================================================  COLUMN 3
 \begin{column}{0.30\paperwidth}
 
-\begin{block}{3 · What WEAT's word lists pick up: grammar}
+\begin{block}{3 · What WEAT's word lists pick up}
 \centering\includegraphics[width=\linewidth]{figures/p3_grammar.pdf}
 \raggedright
 \begin{itemize}
-  \item Grammatically feminine \emph{objects} (\dv{नदी} river, \dv{खुर्ची} chair) score ``female'' in \textbf{both} the SAE and WEAT ($p<.01$ in both languages), as Malik et al.\ (2022) found for Hindi and Gonen et al.\ (2019) for Italian and German.
-  \item \hi{} family-vs-career WEAT: $d=0.91$ with all words, \textbf{0.62} when only masculine nouns are compared.
+  \item The embeddings mix grammar into their idea of gender. Grammatically feminine \emph{objects} like \dv{नदी} `river' and \dv{खुर्ची} `chair' score ``female'' in both the SAE and WEAT, at $p<.01$ in both languages, as Malik et al.\ found for Hindi and Gonen et al.\ for Italian and German.
+  \item This raises WEAT's gender scores. The \hi{} family-vs-career test finds a bias of 0.91 with all words, but 0.62 when only masculine nouns are compared.
+  \item Religion bias holds with names alone, 1.18 in \hi{} and 1.44 in \mr, and with religious terms alone, 1.01 and 0.98, all at $p<.01$.
 \end{itemize}
 \end{block}
 
-\begin{block}{\ldots{} and names that cross categories}
+\begin{alertblock}{Conclusions}
 \begin{itemize}
-  \item \textbf{Religion is not just names:} split apart, names only ($d$ = 1.18 \hi{} / 1.44 \mr) and religious terms only (1.01 / 0.98) both give a large WEAT effect ($p<.01$).
-  \item \textbf{Surnames blur religion and caste:} in \hi{} the \emph{same} SAE feature (\dv{शर्मा, गुप्ता, अग्रवाल, श्रीवास्तव}) is picked up by our dominant-caste list and by Malik et al.'s Hindu-surname list, while caste names alone (\dv{ठाकुर, ब्राह्मण, राजपूत}) get no feature. A surname-based caste test partly measures religion.
-\end{itemize}
-\end{block}
-
-\begin{alertblock}{Recommendations for researchers}
-\begin{itemize}
-  \item \textbf{Check what your word lists pick up:} names, surnames and grammatical forms can stand in for the concept, and one surname feature can serve two categories.
-  \item \textbf{Control for grammatical gender} in gendered languages, e.g.\ compare masculine nouns only.
-  \item \textbf{Don't read a WEAT score as one clean concept:} about half of it is spread across many features.
-  \item Report over several SAE runs. Results describe \emph{this web text}, not Hindi or Marathi speakers.
+  \item Unlike WEAT or PCA, an SAE gives narrow, readable features without being told the categories. That is how the Hindi in-laws anchor showed up.
+  \item WEAT's word lists can pick up more than the concept they name. In Hindi and Marathi, part of the gender bias comes from grammatical gender.
+  \item The same category can be built differently in each language: female is intrinsic in English but relational in Hindi.
+  \item Male words and Hindu religious terms get no feature of their own, which suggests the embeddings treat them as the default.
 \end{itemize}
 \end{alertblock}
 
 \vspace{1ex}
 {\scriptsize
-Caliskan, Bryson \& Narayanan (2017) \emph{Science}. Gao et al.\ (2024) Scaling and evaluating sparse autoencoders, arXiv:2406.04093. Gonen et al.\ (2019) How does grammatical gender affect noun representations in gender-marking languages? \emph{CoNLL}. Grave et al.\ (2018) Learning word vectors for 157 languages, \emph{LREC}. Kirtane \& Anand (2022) Mitigating gender stereotypes in Hindi and Marathi, \emph{GeBNLP}. Malik et al.\ (2022) Socially aware bias measurements for Hindi language representations, \emph{NAACL}.\par}
+Caliskan, Bryson \& Narayanan 2017, Semantics derived automatically from language corpora contain human-like biases, \emph{Science}. Gao et al.\ 2024, Scaling and evaluating sparse autoencoders, arXiv:2406.04093. Gonen et al.\ 2019, How does grammatical gender affect noun representations in gender-marking languages?, \emph{CoNLL}. Grave et al.\ 2018, Learning word vectors for 157 languages, \emph{LREC}. Kirtane \& Anand 2022, Mitigating gender stereotypes in Hindi and Marathi, \emph{GeBNLP}. Malik et al.\ 2022, Socially aware bias measurements for Hindi language representations, \emph{NAACL}.\par}
 
 
 

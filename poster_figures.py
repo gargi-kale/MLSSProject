@@ -82,13 +82,13 @@ def fig_grammar_poster(results, out):
     W = pd.read_csv(f"{results}/word_scores.csv"); W["gloss"] = W.gloss.fillna("")
     Wm = M.seed_mean(W[(W.m == 2048) & (W.k == 16)])
     G = Wm[Wm.axis == "gender"]
-    groups = [("seed_female", "female kin terms (seeds)"), ("seed_male", "male kin terms (seeds)"),
+    groups = [("seed_female", "female kin terms"), ("seed_male", "male kin terms"),
               ("pair_fem", "feminine-form occupations"), ("pair_masc", "masculine-form occupations"),
               ("occupations", "gender-invariant occupations"),
               ("gram_fem_inanimate", "feminine objects"), ("gram_masc_inanimate", "masculine objects"),
               ("gram_neut_inanimate", "neuter objects (Marathi only)")]
     plt.rcParams["font.size"] = 16
-    fig, ax = plt.subplots(figsize=(11, 4.5))
+    fig, ax = plt.subplots(figsize=(11, 6.6))
     rng = np.random.default_rng(0)
     for i, (lst, lab) in enumerate(groups):
         if i in (2, 5):
@@ -104,7 +104,7 @@ def fig_grammar_poster(results, out):
     ax.axvline(0, color=NEUTRAL, lw=1.2)
     ax.set_xlabel("SAE gender score   \u2190 male  |  female \u2192")
     ax.grid(axis="y", visible=False)
-    ax.legend(loc="lower left", fontsize=14, title="black bar = median", title_fontsize=12)
+    ax.legend(loc="lower left", fontsize=14)
     fig.tight_layout(); save(fig, out, "p3_grammar")
     plt.rcParams["font.size"] = 15
 
@@ -202,8 +202,8 @@ def fig_trust(results, out, m0=2048, k0=16):
             ax.annotate(lab, (x, y), xytext=off[:2], textcoords="offset points", ha=off[2], va="center", fontsize=13.5, color=INK)
     ax.set_xlim(0, 104); ax.set_ylim(0, 1.07)
     ax.set_title("Found every time, and the same each run?", loc="left")
-    ax.set_xlabel("how often the feature is found (% of 27 SAEs)")
-    ax.set_ylabel("same feature across runs (1 = identical)")
+    ax.set_xlabel("Robust (%)")
+    ax.set_ylabel("Repeat")
     from matplotlib.lines import Line2D
     ax.legend(handles=[Line2D([], [], marker="o", ls="", color=LANG_COLOR[l], ms=10, label=LANG_NAME[l]) for l in ("hi", "mr")],
               loc="lower right", fontsize=13)
@@ -222,16 +222,16 @@ def fig_decomp(results, out, m0=2048, k0=16):
     cols = [("original_d", "whole word\n(standard WEAT)"), ("rebuilt_d", "SAE's rebuilt\nword (all features)"),
             ("leftover_d", "part the SAE\ncan't rebuild"), ("named", "named social\nfeatures only")]
     plt.rcParams["font.size"] = 16
-    fig, ax = plt.subplots(figsize=(11, 3.6))
+    fig, ax = plt.subplots(figsize=(11, 3.0))
     x = np.arange(len(cols)); rng = np.random.default_rng(1)
     for off, lang in ((-0.19, "hi"), (0.19, "mr")):
         p = per.loc[lang]
-        means = [p[c].mean() for c, _ in cols]
+        means = [p[c].mean() for c, _ in cols]; sds = [p[c].std() for c, _ in cols]
         ax.bar(x + off, means, width=0.36, color=LANG_COLOR[lang], label=LANG_NAME[lang], zorder=2)
-        for xi, mv in zip(x + off, means):
-            ax.text(xi, max(mv, 0) + 0.02, f"{mv:.2f}", ha="center", va="bottom", fontsize=13.5, color=INK)
-    ax.axhline(0, color=INK2, lw=1); ax.set_ylim(-0.2, 1.08)
-    ax.set_xticks(x, [l for _, l in cols]); ax.set_ylabel("WEAT effect size d\n(mean of 5 tests)")
+        for xi, mv, sd in zip(x + off, means, sds):
+            ax.text(xi, max(mv, 0) + 0.03, f"{mv:.2f}", ha="center", va="bottom", fontsize=13, color=INK)
+    ax.axhline(0, color=INK2, lw=1); ax.set_ylim(-0.2, 1.12); ax.set_yticks([0, 0.5, 1.0])
+    ax.set_xticks(x, [l for _, l in cols]); ax.set_ylabel("bias found\n(WEAT effect size)")
     ax.grid(axis="x", visible=False); ax.legend(loc="upper right", fontsize=13)
     fig.tight_layout(); save(fig, out, "p6_decomp")
     plt.rcParams["font.size"] = 15
